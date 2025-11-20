@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>notas clases | exel</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/mysql.css">
+</head>
+<body>
+  <header class="section__menu">
+    <button id="openMenu"><i class="fa-solid fa-bars"></i></button>
+    <nav id="menu" class="section__menu--navbar">
+      <ul class="menu__navbar--list">
+        <li class="navbar__list--item">
+          <a class="list__item--link" href="./index.html">Excel</a>
+        </li>
+        <li class="navbar__list--item">
+          <a class="list__item--link" href="./curso-access.html">Access</a>
+        </li>
+        <li class="navbar__list--item">
+          <a class="list__item--link" href="./curso-git-github.html">Git y GitHub</a>
+        </li>
+        <li class="navbar__list--item">
+          <a class="list__item--link" href="./curso-html.html">HTML</a>
+        </li>
+        <li class="navbar__list--item">
+          <a class="list__item--link" href="./curso-css.html">CSS</a>
+        </li>
+        <li class="navbar__list--item">
+          <a class="list__item--link" href="./curso-javascript.html">JavaScript</a>
+        </li>
+        <li class="navbar__list--item">
+          <a class="list__item--link" href="./curso-mysql.html">MySQL</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section__portada">
+      <h1>Mis conocimientos de MySQL</h1>
+      <p>Aqui voy a poner todo lo que descubir de MySQL, practicando y viendo videos</p>
+    </section>
+    
+    <section class="notas__mysql">
+      <aside class="mysql__aside">
+        <ul>
+          <li class="aside__link">
+            <details>
+              <summary>Introduccion <i class="fa-solid fa-plus"></i></summary>
+              <ul class="aside__sublink">
+                <li>
+                  <a href="#introduccion_1">¿Qué es una base datos?</a>
+                </li>
+                <li>
+                  <a href="#introduccion_2">¿Dónde están las bases de datos?</a>
+                </li>
+                <li>
+                  <a href="#introduccion_3">SGBD más conocidos</a>
+                </li>
+                <li>
+                  <a href="#introduccion_4">¿Qué es un servidor de bases de dato?</a>
+                </li>
+                <li>
+                  <a href="#introduccion_5">¿Que necesitamos para empezar?</a>
+                </li>
+                <li>
+                  <a href="#introduccion_6">¿Qué es SQL?</a>
+                </li>
+                <li>
+                  <a href="#introduccion_7">SQL permite</a>
+                </li>
+                <li>
+                  <a href="#introduccion_8">¿Qué es una consulta SQL?</a>
+                </li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="aside__link">
+            <details>
+              <summary>Abstraccion y modelado <i class="fa-solid fa-plus"></i></summary>
+              <ul class="aside__sublink">
+                <li>
+                  <a href="#abstraccionModelado1">¿Qué es la Abstracción de Datos?</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado2">¿Qué es el Modelado de Datos?</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado3">Modelos principales</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado4">Componentes desde lo más básico</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado5">Cardinalidades</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado6">Tipos de datos comunes</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado7">Todos los tipos de datos</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado8">Primary y foreing key</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado9">Integridad de datos</a>
+                </li>
+                <li>
+                  <a href="#abstraccionModelado10">Integridad de datos</a>
+                </li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="aside__link">
+            <details>
+              <summary>Comandos SQL <i class="fa-solid fa-plus"></i></summary>
+              <ul class="aside__sublink">
+                <li>
+                  <a href="">DDL</a>
+                </li>
+                <li>
+                  <a href="">DML</a>
+                </li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="aside__link">
+            <details>
+              <summary>Joins <i class="fa-solid fa-plus"></i></summary>
+              <ul class="aside__sublink">
+                <li>
+                  <a href="">¿Qué es un Join?</a>
+                </li>
+                <li>
+                  <a href="">Inner Join</a>
+                </li>
+                <li>
+                  <a href="">Left Join</a>
+                </li>
+                <li>
+                  <a href="">Right Join</a>
+                </li>
+                <li>
+                  <a href="">Full Join</a>
+                </li>
+              </ul>
+            </details>
+            
+          </li>
+
+          <li class="aside__link">
+            <details>
+            <summary>Subconsultas <i class="fa-solid fa-plus"></i></summary>
+              <ul class="aside__sublink">
+                <li>
+                  <a href="">¿Qué son las subconsultas?</a>
+                </li>
+                <li>
+                  <a href="">Reglas para una subconsulta</a>
+                </li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="aside__link">
+            <details>
+              <summary>Normalización <i class="fa-solid fa-plus"></i></summary>
+              <ul class="aside__sublink">
+                <li>
+                  <a href="">¿Qué es la normalización</a>
+                </li>
+                <li>
+                  <a href="">Forma normal 1 (1FN)</a>
+                </li>
+                <li>
+                  <a href="">Forma normal 2 (2FN)</a>
+                </li>
+                <li>
+                  <a href="">Forma normal 3 (3FN)</a>
+                </li>
+              </ul>
+            </details>
+          </li>
+
+          <li>
+            <details>
+              <summary>Dependencia transitiva <i class="fa-solid fa-plus"></i></summary>
+              <ul  class="aside__sublink">
+                <li>
+                  <a href="">¿Qué es una dependencia transitiva</a>
+                </li>
+                <li>
+                  <a href="">¿Hasta que forma llegar?</a>
+                </li>
+                <li>
+                  <a href="">¿Y la 4FN y las otras?</a>
+                </li>
+                <li>
+                  <a href="">Formas normales mas comunes</a>
+                </li>
+                <li>
+                  <a href="">¿Cuando se usan?</a>
+                </li>
+            </details>
+            </ul>
+          </li>
+        </ul>
+      </aside>
+
+      <article class="mysql__introduccion">
+        <!-- INICIO DE LA SECCION DE INTRODUCCION DE MYSQL -->
+        <div>
+          <h2 class="subtitulo">Introduccion a MySQL</h2>
+          <!-- QUE ES UNA BASE DE DATOS -->
+          <div id="introduccion_1">
+            <h3>¿Qué es una base de tados?</h3>
+            <p>Una base de datos es un conjunto de datos pertenecientes a un mismo contexto y almacenados sistemáticamente para su posterior uso.</p>
+            <p>Pueden ser datos cuyo contenido o temática difieren entre sí, pero que poseen relaciones en común</p>
+            <p>Por ejemplo: una lista de alumnos no tiene nada que ver con una lista de libros, pero si un alumno quiere retirar los libros de una biblioteca, existe una relación</p>
+          </div>
+
+          <!-- DONDE ESTAN LAS BASES DE DATOS -->
+          <div id="introduccion_2">
+            <h3>¿Donde estan las bases de datos?</h3>
+            <p>Las bases de datos se encuentran en el nivel más bajo dentro de un entorno de un sistema de bases de datos</p>
+            <p>Generalmente se los considera como parte física, ya que, aunque sean un contenido lógico, se encuentran almacenados o creados en un dispositivo físico. Por ejemplo, un servidor.</p>
+            <p>Para que un usuario pueda acceder a los datos de una base de datos, necesita de un software especial conocido como <span class="palabra__clave">SGBD (sistema de gestor de base de datos)</span> o <span class="palabra__clave">DBMS (Database Management System)</span></p>
+          </div>
+
+          <!-- SGBD MAS CONOCIDOS -->
+          <div id="introduccion_3">
+            <h3>SGBD más conocidos</h3>
+            <ul class="sql__notas--listas sgbd__conocidos">
+              <li>
+                <span>Relacionales</span>
+                <ol>
+                  <li>
+                    MySQL
+                  </li>
+                  <li>
+                    MariaBD
+                  </li>
+                  <li>  
+                    PostgreSQL
+                  </li>
+                  <li>
+                    Ms. Access
+                  </li>
+                  <li>
+                    Entre otros...
+                  </li>
+                </ol>
+              </li>
+
+              <li>
+                <span>No Relacionales</span>
+                <ol>
+                  <li>
+                    MongoDB
+                  </li>
+                  <li>
+                    Cassandra
+                  </li>
+                  <li>
+                    Elastic seach
+                  </li>
+                  <li>
+                    Entre otros...
+                  </li>
+                </ol>
+              </li>
+            </ul>
+          </div>
+
+          <!-- QUE ES UN SERVIDOR DE BASES DE DATOS -->
+          <div id="introduccion_4">
+            <h3>¿Qué es un servidor de bases de dato?</h3>
+            <p>Un servidor es una computadora que ofrece servicio o recursos a otras computadoras, llamadas clientes, a través de una red <span class="palabra__clave">(como internet o una red local)</span>.</p>
+            <p>Un servidor da bases de datos a justamente una computadora <span class="palabra__clave">(local remoto)</span> que se encarga de organizar, almacenar y permitir el acceso a datos de forma segura y eficiente.</p>
+            <p>El servidor de bases de datos es quien tiene instalado dentro al <span class="palabra__clave">SGBD</span>. Por ejemplo, puedo tener una base de datos con MySQL, otro con Oracle, otro con una base de datos no relacional, etc.</p>
+            <p>Para poder usar una base de datos tenemos que contar o instalar un servidor.</p>
+          </div>
+
+          <!-- QUE NECCESITAMOS PARA EMPEZAR -->
+          <div id="introduccion_5">
+            <h3>¿Qué necesitamos para empezar?</h3>
+            <ul class="sql__notas--listas">
+              <li>
+                <span class="palabra__clave">Wamp server</span>: solo para Windows
+              </li>
+              <li>
+                <span class="palabra__clave">XAMPP server</span>: Windows, Linux y macOS
+              </li>
+              <li>
+                <span class="palabra__clave">Lamp server</span>: solo para Linux
+              </li>
+              <li>
+                <span class="palabra__clave">Mamp server</span>: solo para macOS y Windows
+              </li>
+              <li>
+                Entre otros...
+              </li>
+            </ul>
+          </div>
+
+          <!-- QUE ES SQL -->
+          <div id="introduccion_6">
+            <h3>¿Qué es SQL?</h3>
+            <p>SQL (Structured Query Language) es un lenguaje usado para gestionar bases de datos relacionales. Permite consultar, insertar, modificar y eliminar datos de forma estructurada.</p>
+            <p>Sus comandos se agrupan en categorías como DDL (definición), DML (manipulación) y DCL (control de acceso). Ejemplos comunes son SELECT, INSERT, UPDATE y DELETE.</p>
+            <p>SQL es compatible con sistemas como MySQL, PostgreSQL y SQL Server. Es esencial para el análisis de datos, desarrollo web y administración de información.</p>
+          </div>
+
+          <!-- SQL PERMITE -->
+          <div id="introduccion_7">
+            <h3>SQL permite</h3>
+            <ul class="sql__notas--listas">
+              <li>
+                Guardar datos <strong>(Por ejemplo, registrar un usuario en una app)</strong>.
+              </li>
+              <li>
+                Buscar datos <strong>(como listar tidis los productos de una tienda)</strong>.
+              </li>
+              <li>
+                Actualizar datos <strong>(como cambiar el precio de un producto)</strong>.
+              </li>
+              <li>
+                Eliminar datos <strong>(como borrar un usuario de una red social)</strong>.
+              </li>
+              <li>
+                Crear o modificar estructuras <strong>(como agregar una nueva tabla o columna)</strong>.
+              </li>
+              <li>
+                Mas conocifo como CRUD
+                <ul>
+                  <li>
+                    C <i class="bi bi-arrow-right"></i> Create <b>(Crear)</b>: <span class="palabra__clave">Insertar nuevos datos</span>
+                  </li>
+                  <li>
+                    R <i class="bi bi-arrow-right"></i> React <b>(Leer)</b>: <span class="palabra__clave">Consultar o ver datos existentes</span>
+                  </li>
+                  <li>
+                    U <i class="bi bi-arrow-right"></i> Update <b>(Actualizar)</b>: <span class="palabra__clave">Modificar datos ya guardados</span>
+                  </li>
+                  <li>
+                    D <i class="bi bi-arrow-right"></i> Delete <b>(Elimimar)</b>: <span class="palabra__clave">borrar datos de la base</span>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- QUE ES UNA CONSULTA SQL -->
+          <div id="introduccion_8">
+            <h3>¿Qué es una consulta SQL?</h3>
+            <p>Es una instruccion que le das a una base de datos para que devuelva, modifique o gestione informacion.</p>
+            <p>Es como hacerle una pregunta o darle una orden a la base de datos usando el lenguaje SQL</p>
+            <p>Segun lo que se hace, las consultas se agrupan en:</p>
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>Tipo</th>
+                  <th>Significado</th>
+                  <th>Ejemplos</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>DDL</td>
+                  <td>Definicion de datos <span class="palabra__clave">(data definition language)</span></td>
+                  <td>create, alter, rename, commet, truncate, drop</td>
+                </tr>
+                <tr>
+                  <td>DML</td>
+                  <td>Manipulacion de datos <span class="palabra__clave">(data manupulation language)</span></td>
+                  <td>select, insert, update, delete, merge</td>
+                </tr>
+                <tr>
+                  <td>DCL</td>
+                  <td>Control de datos <span class="palabra__clave">(data control language)</span></td>
+                  <td>grant, revoke</td>
+                </tr>
+                <tr>
+                  <td>TCL</td>
+                  <td>Control de transacciones <span class="palabra__clave">(transaction control language)</span> </td>
+                  <td>commit, rollback, set transaction</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <!-- FIN DE LA SECCION DE INTRODUCCION -->
+
+        <!-- INICIO DE LA SECCION DE ABSTRACCION Y MODELADO DE DATOS -->
+        <div class="abstraccion__modelado" id="abstraccionModelado">
+          <h2 class="subtitulo">Abstraccion y modelado de datos</h2>
+          <!--  QUE ES LA ABSTRACCION DE DATOS -->
+          <div id="abstraccionModelado1">
+            <h3>¿Qué es la Abstracción de Datos?</h3>
+            <p>La abstracción es una forma de simplificar la realidad para poder trabajar con información sin enredarte con detalles innecesarios.</p>
+            <p>Piensa asi:</p>
+            <ul class="sql__notas--listas">
+              <li>
+                La realidad es compleja.
+              </li>
+              <li>
+                La base de datos necesita una versión más simple y organizada de esa realidad.
+              </li>
+              <li>
+                La abstracción es el proceso de convertir esa realidad en algo entendible por un sistema.
+              </li>
+            </ul>
+
+            <h5>La abstracción:</h5>
+            <ul class="sql__notas--listas">
+              <li>
+                Oculta detalles que no importan.
+              </li>
+              <li>
+                Muestra solo lo que sí importa.
+              </li>
+              <li>
+                Organiza la información para que pueda construirse una base de datos.
+              </li>
+            </ul>
+          </div>
+
+          <!-- QUE ES EL MODELADO DE DATOS -->
+          <div id="abstraccionModelado2">
+            <h3>¿Qué es el Modelado de Datos?</h3>
+            <p>Una vez que haces la abstracción, necesitas dibujar/organizar esa información para poder convertirla en una base de datos.</p>
+            <p>A eso se le llama modelado de datos.</p>
+            <h5>El modelado de datos:</h5>
+            <ul class="sql__notas--listas">
+              <li>
+                Define qué información existe.
+              </li>
+              <li>
+                Describe cómo se relaciona.
+              </li>
+              <li>
+                Indica cómo se estructura.
+              </li>
+              <li>
+                Permite evitar errores antes de crear la base.
+              </li>
+            </ul>
+            <p>Es el “plano” antes de construir la base de datos real.</p>
+          </div>
+
+          <!-- MODELOS PRINCIPALES -->
+          <div id="abstraccionModelado3">
+            <h3>Modelos principales</h3>
+            <h4>Modelo Entidad–Relación</h4>
+            <p>Es el modelo donde dibujas el sistema.</p>
+            <p>Sirve para entender el problema sin pensar en tablas todavía.</p>
+            <h5>Aquí se definen:</h5>
+            <ul class="sql__notas--listas">
+              <li>
+                Entidades
+              </li>
+              <li>
+                Atributos
+              </li>
+              <li>
+                Relaciones
+              </li>
+              <li>
+                Cardinalidades
+              </li>
+            </ul>
+            <p>Es una representación conceptual del mundo real.</p>
+
+            <h4>Modelo Relacional</h4>
+            <p>Es el modelo que usan los sistemas como MySQL, PostgreSQL, SQL Server.</p>
+            <p>Convierte todo lo del modelo entidad–relación en:</p>
+            <ul class="sql__notas--listas">
+              <li>
+                Tablas
+              </li>
+              <li>
+                Columnas
+              </li>
+              <li>
+                Filas
+              </li>
+              <li>
+                Tipos de datos
+              </li>
+              <li>
+                Claves
+              </li>
+            </ul>
+            <p>Este modelo ya sirve para escribir SQL.</p>
+          </div>
+
+          <!-- COMPONENTES DESDE LO MAS BASICO -->
+          <div id="abstraccionModelado4">
+            <h3>Componentes desde lo más básico</h3>
+            <h4>Entidades</h4>
+            <p>Son “cosas” que existen en el mundo real y que necesitas guardar.</p>
+            <p>Una entidad representa un grupo de datos.</p>
+
+            <h4>Atributos</h4>
+            <p>Son características de una entidad.</p>
+            <p>Si la entidad es el “objeto”, los atributos son sus “propiedades”.</p>
+
+            <h4>Relaciones</h4>
+            <p>Conectan entidades entre sí.</p>
+            <p>Indican cómo se comunican los datos o qué vínculo tienen.</p>
+          </div>
+
+          <!-- CARDINALIDADES -->
+          <div id="abstraccionModelado5" class="cardinalidad">
+            <h3>Cardinalidades</h3>
+            <p>La cardinalidad indica cuántos elementos de una entidad pueden relacionarse con otra entidad.</p>
+            <p>Hay tres básicas:</p>
+            <ul>
+              <li>
+                <h5>1 a N <span class="palabra__clave">(1 a muchos)</span></h5>
+                <p>por ejemplo 1 persona puede tener n autos y viceversa, muchos autos pueden ser de una persona</p>
+                <img src="./imagenes/img_mysql/relacion 1 a n.webp" alt="">
+              </li>
+              <li>
+                <h5>1 a 1</h5>
+                <p>Por ejemplo, a un alumno únicamente le pertenece una libreta y viceverza, yba libreta le pertenece unicamente a un alumno</p>
+                <img src="./imagenes/img_mysql/relacion 1 a 1.webp" alt="">
+              </li>
+              <li>
+                <h5>N a N <span class="palabra__clave">(muchos a muchos)</span></h5>
+                <p>Por ejemplo, muchos alumnnos pueden tener mychas materias y viceversa, muchas materias pueden contener a muchos alumnos</p>
+                <img src="./imagenes/img_mysql/relacion n a n.jpg" alt="">
+              </li>
+            </ul>
+          </div>
+
+          <!-- TIPOS DE DATOS -->
+          <div>
+            <h3 id="abstraccionModelado6">Tipos de datos comunes</h3>
+            <p>Los atributos de las entidades deben de cumplir o pueden ser únicamente ciertos tipos de datos, entre los más importantes, utilizamos:</p>
+            <ul class="sql__notas--listas">
+              <li>
+                Numericos <span class="palabra__clave">(int o double)</span>:
+                <span>Se utilizan para representar valores/atributos de carácter numéricos tanto entero, como decimales</span>
+              </li>
+              <li>
+                Texto <span class="palabra__clave">(varchar)</span>
+                <span>Se utiliza para representar valores de texto como cadenas de caracteres, palabras, etc.</span>
+              </li>
+              <li>
+                <span class="palabra__clave">Date</span>
+                <span>se utiliza para representar fechas, horas, minutos, segundos, etc.</span>
+              </li>
+              <li>
+                <span class="palabra__clave">Boolean</span>
+                <span> se utiliza para representar valores verdaderos o falsos <strong>(true o false)</strong></span>
+              </li>
+            </ul>
+
+            <h3 id="abstraccionModelado7">Todos los tipos de datos</h3>
+            <ul class="sql__notas--listas">
+              <li>
+                <h5>Numericos</h5>
+                <ol>
+                  <li>
+                    Int: enteros normales
+                  </li>
+                  <li>
+                    Bigint: entero muy grande
+                  </li>
+                  <li>
+                    Smalling: entero pequeñoDecimal: número exacto con decimal
+                  </li>
+                  <li>
+                    Float: número decimal aproximado
+                  </li>
+                  <li>
+                    Bit: valor binario aproximado
+                  </li>
+                  <li>
+
+                  </li>
+                </ol>
+              </li>
+
+              <li>
+                <h5>Texto</h5>
+                <ol>
+                  <li>
+                    Char(n): texto fijo de n caracteres
+                  </li>
+                  <li>
+                    Varchar(n): texto variable hasta n caracteres
+                  </li>
+                  <li>
+                    Text: texto largo sin límite definido
+                  </li>
+                </ol>
+              </li>
+
+              <li>
+                <h5>Fecha y hora</h5>
+                <ol>
+                  <li>
+                    Date: solo fecha
+                  </li>
+                  <li>
+                    Time: solo horaDatetime: texto y hora
+                  </li>
+                  <li>
+                    Timestamp: fecha y hora con zona horaria
+                  </li>
+                  <li>
+
+                  </li>
+                </ol>
+              </li>
+
+              <li>
+                <h5>Binarios</h5>
+                <ol>
+                  <li>
+                    Binary(n): datos binarios fijos
+                  </li> 
+                  <li>
+                    Varbinary: datos binarios variables
+                  </li>
+                </ol>
+              </li>
+            </ul>
+            
+          </div>
+
+          <!-- PRIMARY Y FORAING KEY -->
+          <div id="abstraccionModelado8">
+            <h3>Primary y foreing key</h3>
+            <p>Para poder relacionar entre tablas, cada elemento de cada tabla debe identificarse de forma única, de forma tal que, al relacionar tablas no haya confusiones entre valores repetidos. Para ello utilizamos dos tipos de claves.</p>
+
+            <h4>llave primaria <span class="palabra__clave">(primary key)</span></h4>
+            <p>son valores que identifican de manera única a cada fila o registro de una tabla, esto quiere decir que no se puede repetir, por ejemplo un numero de cliente</p>
+            <ul class="sql__notas--listas">
+              <li>
+                Identificador unico
+              </li>
+              <li>
+                No se repite
+              </li>
+              <li>
+                Permite distinguir cada registro
+              </li>
+
+              <h4>llave foranea <span class="palabra__clave">Foreinf key</span></h4>
+              <p>es un campo de una tabla x que sirve para enlazar, o relacionar entre si con otra tabla y en el cual el campo es una llave primaria (primary key). Es decir, una llave foránea en una tabla, es la llave primaria en otra</p>
+              <ul class="sql__notas--listas">
+                <li>
+                  Conecta una tabla con otra.
+                </li>
+                <li>
+                  Maintiene relaciones correctas.
+                </li>
+                <li>
+                  Evita datos incoherentes.
+                </li>
+              </ul>
+            </ul>
+          </div>
+
+          <!-- integridad de datos -->
+          <div id="abstraccionModelado9" class="integridad__datos">
+            <h3>Integridad de datos</h3>
+            <p>La base de datos debe mantener orden y coherencia.</p>
+            <p>Para eso se aplican reglas llamadas restricciones.</p>
+            <p>Las mas importantes:</p>
+            <ul class="sql__notas--listas">
+              <li>
+                <h5>Integridad de indentidads</h5>
+                <p>Cada tabla debe tener una clave primaria válida.</p>
+              </li>
+
+              <li>
+                <h5>Integridad referencial</h5>
+                <p>No puede haber relaciones rotas entre tablas.</p>
+              </li>
+
+              <li>
+                <h5>Integridad de dominio</h5>
+                <p>Los datos deben ser del tipo correcto.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PROCESO COMPLETO DESDE CERO  -->
+          <div id="abstraccionModelado10">
+            <h3>Proceso completo desde cero</h3>
+            <ol class="sql__notas--listas">
+              <li>
+                Entender el problema real
+              </li>
+              <li>
+                Identificar identidades 
+              </li>
+              <li>
+                Definir atributos
+              </li>
+              <li>
+                Definir relaciones
+              </li>
+              <li>
+                Asignar cardinalidades
+              </li>
+              <li>  
+                Crear un modelo conceptual <span class="palabra__clave">(der)</span>
+              </li>
+              <li>
+                Convertirlo en modelo relacional (tablas)
+              </li>
+              <li>
+                Definir tipos de datos
+              </li>
+              <li>
+                Definir claves
+              </li>
+              <li>
+                Normalizar
+              </li>
+              <li>
+                Crear la base en SQL
+              </li>
+            </ol>
+          </div>
+        </div>
+        <!-- fin de la seccion de abstraccion y modelado de datos -->
+
+        <!-- INICIO DE LA SECCION DE LOS COMANDOS BASICOS DE SQL USANDO MYSQL -->
+        <div class="">
+          <h2>Comandos basicos de sql (MySQ)</h2>
+        </div>
+
+        <div class="">
+
+        </div>
+
+        <div class="">
+
+        </div>
+
+        <div class="">
+
+        </div>
+
+        <div class="">
+
+        </div>
+
+        <div class="">
+
+        </div>
+
+      </article>
+    </section>
+  </main>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

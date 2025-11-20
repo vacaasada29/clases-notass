@@ -1,0 +1,199 @@
+:root {
+  --bg: #f3f9ff;
+  --text: #111827;
+  --accent: #3B82F6;
+  --card: #FFFFFF;
+  --sub-titulo: #f97316;
+  --sub-sub-titulo: #538135;
+  --palabra-importante: #DC143C;
+}
+
+.notas__mysql {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 20px;
+  align-items: flex-start;
+  background-color: var(--text);
+  gap: 1rem;
+}
+
+.mysql__aside {
+  width: 450px;
+  background-color: var(--card);
+  position: sticky;
+  top: 20px;
+  z-index: 10;
+  box-shadow: 0 0 20px rgba(0,0,0,.3);
+  overflow: auto;
+  max-height: calc(100vh - 40px);
+}
+
+.mysql__aside > ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.mysql__aside summary {
+  font-weight: bold;
+  list-style: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 1rem;
+}
+
+.mysql__aside summary:hover {
+  background-color: rgba(0,0,0,.1);
+}
+
+.mysql__aside summary i {
+  color: var(--sub-titulo);
+  transition: all 2s linear;
+}
+
+.mysql__aside .aside__sublink  {
+  list-style: outside;
+  list-style-position: inside;
+}
+
+.mysql__aside .aside__sublink li  {
+  color: var(--text);
+  margin-left: 20px;
+  padding: .5rem;
+}
+
+.notas__mysql .aside__sublink a {
+  color: var(--text);
+  transition: .2s linear;
+  position: relative;
+  font-size: 1.2rem;
+}
+
+.notas__mysql .aside__sublink a::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 0;
+  height: 2px;
+  border: 3px;
+  background-color: var(--accent);
+  transition: .3s linear;
+}
+
+.notas__mysql .aside__sublink a:hover::after {
+  width: 100%;
+}
+
+.notas__mysql .aside__sublink a:hover {
+  color: var(--accent);
+}
+
+.mysql__introduccion {
+  max-width: 800px;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.mysql__introduccion > div {
+  background-color: var(--card);
+  padding: 3rem 1rem;
+  border-radius: 5px;
+  box-shadow: 0 0 40px rgba(255, 255, 255,.3);
+}
+
+.mysql__introduccion h2 {
+  text-align: center;
+  font-size: 2rem;
+  position: relative;
+  padding: .3rem;
+  margin-bottom: 50px;
+}
+
+.mysql__introduccion h2::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150px;
+  height: 5px;
+  border-radius: 100%;
+  background-color: var(--accent);
+}
+
+.mysql__introduccion > div {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.mysql__introduccion > div > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+ul.sql__notas--listas {
+  list-style: outside;
+  list-style-position: inside;
+}
+
+ol.sql__notas--listas {
+  list-style: decimal;
+  list-style-position: inside;
+}
+
+.sql__notas--listas li {
+  margin: 10px;
+}
+
+.sql__notas--listas li > ol {
+  list-style: decimal;
+  margin-left: 20px;
+}
+
+.sgbd__conocidos {
+  display: flex;
+  gap: 3rem;
+  list-style: none;
+}
+
+.sgbd__conocidos span {
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.sql__notas--listas h5 {
+  display: inline-block;
+}
+
+.sql__tabla {
+  width: 100%;
+  border: 1px solid var(--text);
+  border-collapse: collapse;
+}
+
+.sql__tabla th {
+  background-color: var(--sub-sub-titulo);
+  color: var(--card);
+}
+
+.sql__tabla :is(tr,th,td) {
+  border: 1px solid var(--text);
+  padding: 7px;
+  border-collapse: collapse;
+}
+
+.cardinalidad img {
+  max-width: 650px;
+  width: 100%;
+  margin: 20px 10px;
+}
