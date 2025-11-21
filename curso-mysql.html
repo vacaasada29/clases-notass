@@ -1721,6 +1721,111 @@
 
         </article>
 
+        <article>
+          <h2>La normalizacion</h2>
+          <div>
+            <h3>¿Qué es la normalización?</h3>
+            <p>La normalización es un proceso que organiza los datos dentro de una base de datos para eliminar redundancias, evitar errores y asegurar que la información esté bien estructurada. Su objetivo principal es garantizar que cada dato esté en el lugar correcto, sin duplicados y con relaciones claras.</p>
+          </div>
+
+          <div>
+            <h3>¿Para qué sirve la normalización?</h3>
+            <p>La normalización evita información repetida, mantiene coherencia entre tablas, reduce inconsistencias y mejora el rendimiento del sistema al organizar correctamente la estructura de la base.</p>
+            <ul class="sql__notas--listas">
+              <li>Evitar duplicación innecesaria de datos.</li>
+              <li>Reducir problemas de actualización.</li>
+              <li>Asegurar que cada dato tenga un propósito claro.</li>
+              <li>Separar correctamente las entidades.</li>
+              <li>Crear relaciones lógicas y bien definidas.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Reglas clave antes de normalizar</h3>
+            <p>Antes de aplicar las formas normales, la tabla debe representar una sola entidad, tener una clave primaria válida y todos los datos deben estar relacionados con esa entidad.</p>
+            <ul class="sql__notas--listas">
+              <li>La tabla debe tener clave primaria.</li>
+              <li>No debe mezclar varias entidades en una misma tabla.</li>
+              <li>Los atributos deben describir solo a la entidad principal.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>1ª Forma Normal (1FN)</h3>
+            <p>Una tabla está en 1FN cuando todos sus datos son atómicos, sin campos repetidos y sin grupos de datos dentro de una misma celda.</p>
+            <ul class="sql__notas--listas">
+              <li>Los valores no pueden estar divididos dentro de un mismo campo.</li>
+              <li>No se permiten listas, arrays o varios datos en una sola celda.</li>
+              <li>Todas las filas deben tener la misma cantidad de columnas.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>2ª Forma Normal (2FN)</h3>
+            <p>Una tabla está en 2FN cuando cumple 1FN y además no existen dependencias parciales, es decir, ningún atributo depende de solo una parte de una clave primaria compuesta.</p>
+            <ul class="sql__notas--listas">
+              <li>La clave primaria puede ser simple o compuesta.</li>
+              <li>Se eliminan campos que dependen de solo una parte de la clave compuesta.</li>
+              <li>Los atributos deben depender completamente de la clave primaria.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>3ª Forma Normal (3FN)</h3>
+            <p>Una tabla está en 3FN cuando cumple 2FN y además no existen dependencias transitivas, es decir, cuando un atributo no depende de otro atributo que no sea la clave primaria.</p>
+            <ul class="sql__notas--listas">
+              <li>Eliminar columnas que dependen de otras columnas no clave.</li>
+              <li>Evitar que un atributo describa a otro atributo.</li>
+              <li>Solo deben quedar datos que dependan directamente de la clave primaria.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Forma Normal de Boyce-Codd (FNBC)</h3>
+            <p>Es una versión más estricta de la 3FN. Se aplica cuando existen dependencias funcionales complicadas o claves alternativas que provocan inconsistencias.</p>
+            <ul class="sql__notas--listas">
+              <li>La clave determinante siempre debe ser una clave candidata.</li>
+              <li>Evita anomalías avanzadas de actualización.</li>
+              <li>Es útil para bases con múltiples claves candidatas.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Ventajas de normalizar</h3>
+            <p>La normalización mantiene la base limpia, ordenada y eficiente, reduciendo errores y facilitando modificaciones futuras.</p>
+            <ul class="sql__notas--listas">
+              <li>Reduce redundancia de datos.</li>
+              <li>Facilita actualizaciones y mantenimiento.</li>
+              <li>Evita inconsistencias en la información.</li>
+              <li>Mejora la integridad de la base.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Desventajas de normalizar</h3>
+            <p>Demasiada normalización puede generar demasiadas tablas, dificultar ciertas consultas y requerir más JOINs.</p>
+            <ul class="sql__notas--listas">
+              <li>Puede aumentar el número de tablas.</li>
+              <li>Las consultas pueden volverse más complejas.</li>
+              <li>Puede afectar rendimiento en reportes pesados.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Cuándo no normalizar demasiado</h3>
+            <p>En sistemas donde la velocidad de lectura es más importante que la organización estricta, una ligera desnormalización puede ser útil.</p>
+            <ul class="sql__notas--listas">
+              <li>Reportes muy grandes.</li>
+              <li>Consultas que requieren mínimos JOINs.</li>
+              <li>Lecturas masivas frecuentes.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Resumen final</h3>
+            <p>La normalización organiza la base en formas normales, evitando redundancias y garantizando integridad. Es clave para un diseño robusto y profesional, y se aplica antes de implementar la base en SQL para asegurar una estructura sólida y sin errores.</p>
+          </div>
+        </article>
       </div>
     </section>
   </main>
