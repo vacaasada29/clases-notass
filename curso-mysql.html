@@ -379,7 +379,7 @@
             </details>
           </li>
 
-          <li class="aside__link">
+          <li class="aside__li">
             <details class="aside__details">
               <summary>Dependencia transitiva <i class="fa-solid fa-plus"></i></summary>
               <ul  class="aside__sublink">
@@ -1595,6 +1595,131 @@
           </div>
         </article>
         <!-- FIN DE LA SECCION DE JOIN -->
+
+        <!-- INICIO DE LA SECCION DE SUBCONSULTAS -->
+        <article>
+          <h2>Subconsultas</h2>
+
+        <div>
+          <h3>¿Qué es una subconsulta?</h3>
+          <p>Una subconsulta es una consulta SQL que se ejecuta dentro de otra consulta mayor. Sirve para obtener datos que dependen de otro resultado y puede devolver un valor, una fila, una columna o una tabla completa.</p>
+        </div>
+
+        <div>
+          <h3>¿Para qué sirven las subconsultas?</h3>
+          <p>Permiten filtrar datos usando resultados dinámicos, comparar valores derivados, crear listas para IN, generar tablas temporales lógicas y construir condiciones complejas.</p>
+          <ul class="sql__notas--listas">
+            <li>Filtrar datos con resultados calculados.</li>
+            <li>Comparar valores contra datos dinámicos.</li>
+            <li>Crear listas de valores para IN.</li>
+            <li>Construir tablas temporales lógicas.</li>
+            <li>Resolver condiciones avanzadas.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Tipos generales de subconsultas</h3>
+          <h4>Subconsultas en WHERE</h4>
+          <p>Se usan para filtrar datos usando el resultado de otra consulta. Pueden devolver uno o varios valores.</p>
+        
+          <h4>Subconsultas en SELECT</h4>
+          <p>Se ejecutan para cada fila del SELECT externo y sirven para mostrar valores calculados.</p>
+        
+          <h4>Subconsultas en FROM</h4>
+          <p>Conocidas como tablas derivadas, actúan como una tabla temporal que solo existe dentro de la consulta.</p>
+        
+          <h4>Subconsultas en HAVING</h4>
+          <p>Se usan para comparar valores agregados con resultados obtenidos dinámicamente.</p>
+        </div>
+
+        <div>
+          <h3>Tipos según su resultado</h3>
+          <h4>Subconsultas escalares</h4>
+          <p>Devuelven un solo valor y pueden usarse en SELECT, WHERE y HAVING.</p>
+        
+          <h4>Subconsultas que devuelven una columna</h4>
+          <p>Retornan listas de valores, usadas con IN, ANY o ALL.</p>
+        
+          <h4>Subconsultas que devuelven tablas completas</h4>
+          <p>Son las que se utilizan dentro del FROM para crear tablas derivadas temporales.</p>
+        </div>
+
+        <div>
+          <h3>Subconsultas correlacionadas</h3>
+          <p>Dependen de la fila actual de la consulta externa, ejecutándose una vez por cada fila. Son más lentas pero permiten comparaciones avanzadas y filtrados específicos.</p>
+        </div>
+
+        <div>
+          <h3>Subconsultas no correlacionadas</h3>
+          <p>No dependen de la consulta externa. Se ejecutan primero y luego se usa su resultado. Son más rápidas y más usadas.</p>
+        </div>
+
+        <div>
+          <h3>Subconsultas con operadores especiales</h3>
+          <h4>IN</h4>
+          <p>Se utiliza cuando la subconsulta devuelve una lista de valores.</p>
+        
+          <h4>EXISTS</h4>
+          <p>Evalúa si existe al menos una fila que cumpla la condición.</p>
+        
+          <h4>ANY</h4>
+          <p>La condición se cumple si es verdadera para al menos uno de los valores devueltos.</p>
+        
+          <h4>ALL</h4>
+          <p>La condición debe cumplirse para todos los valores devueltos por la subconsulta.</p>
+        </div>
+
+        <div>
+          <h3>Subconsultas y funciones agregadas</h3>
+          <p>Permiten comparar datos actuales con valores agregados como SUM, COUNT, MAX, MIN o AVG. Son esenciales para análisis y reportes avanzados.</p>
+        </div>
+
+        <div>
+          <h3>Comparación: Subconsulta vs JOIN</h3>
+          <h4>¿Cuándo usar subconsultas?</h4>
+          <ul class="sql__notas--listas">
+            <li>Cuando necesitas resultados calculados.</li>
+            <li>Cuando buscas filtros complejos.</li>
+            <li>Cuando no necesitas todas las columnas de otra tabla.</li>
+            <li>Cuando quieres evitar duplicados.</li>
+          </ul>
+        
+          <h4>¿Cuándo usar JOIN?</h4>
+          <ul class="sql__notas--listas">
+            <li>Cuando necesitas combinar columnas de varias tablas.</li>
+            <li>Cuando quieres mostrar datos relacionados.</li>
+            <li>Cuando el rendimiento es crítico.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Errores comunes</h3>
+          <ul class="sql__notas--listas">
+            <li>Usar subconsultas cuando un JOIN sería más simple.</li>
+            <li>Devolver varias columnas cuando el operador solo permite una.</li>
+            <li>Usar subconsultas correlacionadas innecesariamente.</li>
+            <li>Usar IN con miles de resultados (mejor EXISTS).</li>
+            <li>No usar alias en tablas derivadas.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Buenas prácticas</h3>
+          <ul class="sql__notas--listas">
+            <li>Úsalas solo si simplifican la consulta.</li>
+            <li>Prefiere escalares o listas sobre correlacionadas.</li>
+            <li>Asigna alias claros a subconsultas en FROM.</li>
+            <li>Evita usar demasiados niveles de subconsultas.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Resumen final</h3>
+          <p>Las subconsultas permiten resolver problemas donde se necesitan datos derivados, filtros dinámicos o análisis complejos. Son esenciales para SQL profesional y se combinan muy bien con funciones agregadas, operadores especiales y condiciones avanzadas.</p>
+        </div>
+
+
+        </article>
 
       </div>
     </section>

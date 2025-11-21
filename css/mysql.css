@@ -209,3 +209,14 @@ ol.sql__notas--listas {
   width: 100%;
   margin: 10px;
 }
+
+.oracion__clave {
+  height: 50px;
+  background-color: rgb(255, 235, 207);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 6px solid var(--sub-titulo);
+  border-radius: 10px 0 0 10px;
+}
