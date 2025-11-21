@@ -45,7 +45,7 @@
       <p>Aqui voy a poner todo lo que descubir de MySQL, practicando y viendo videos</p>
     </section>
     
-    <section class="notas__mysql">
+    <div class="notas__mysql">
       <aside class="mysql__aside">
         <ul>
           <li class="aside__link">
@@ -215,9 +215,9 @@
         </ul>
       </aside>
 
-      <article class="mysql__introduccion">
+      <section class="mysql__introduccion">
         <!-- INICIO DE LA SECCION DE INTRODUCCION DE MYSQL -->
-        <div>
+        <article>
           <h2 class="subtitulo">Introduccion a MySQL</h2>
           <!-- QUE ES UNA BASE DE DATOS -->
           <div id="introduccion_1">
@@ -396,11 +396,11 @@
               </tbody>
             </table>
           </div>
-        </div>
+        </article>
         <!-- FIN DE LA SECCION DE INTRODUCCION -->
 
         <!-- INICIO DE LA SECCION DE ABSTRACCION Y MODELADO DE DATOS -->
-        <div class="abstraccion__modelado" id="abstraccionModelado">
+        <article>
           <h2 class="subtitulo">Abstraccion y modelado de datos</h2>
           <!--  QUE ES LA ABSTRACCION DE DATOS -->
           <div id="abstraccionModelado1">
@@ -736,35 +736,539 @@
               </li>
             </ol>
           </div>
-        </div>
+        </article>
         <!-- fin de la seccion de abstraccion y modelado de datos -->
 
         <!-- INICIO DE LA SECCION DE LOS COMANDOS BASICOS DE SQL USANDO MYSQL -->
-        <div class="">
+        <article>
           <h2>Comandos basicos de sql (MySQ)</h2>
-        </div>
+          <!-- presentacion de comandos de base de datos -->
+          <div>
+            <h3>Manejo de bases de datos (DDL)</h3>
+            <p>Estos comandos sirven para crear, eliminar o seleccionar bases.</p>
+            <p>Es lo primero que haces en cualquier proyecto.</p>
+          </div>
 
-        <div class="">
+          <!-- CREATEDATABASE -->
+          <div>
+            <h4>CREATE DATABASE</h4>
+            <h5>¿qué es?</h5>
+            <p>Crea una nueva bases en el servidor</p>
 
-        </div>
+            <h5>Para que sirve</h5>
+            <p>Para iniciar un nuevo sistema, proyecto o separar información (ventas, colegio, inventario, etc.).</p>
+            
+            <h5>Cuando se usa</h5>
+            <p>Siempre al comenzar un proyecto o cuando necesitas organizar datos en bases distintas.</p>
 
-        <div class="">
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_create_database.png" alt="">
+          </div>
 
-        </div>
+          <!-- DROP DATABASE -->
+          <div>
+            <h4>DROP DATABASE</h4>
+            <h5>¿qué es?</h5>
+            <p>Elimina una base de datos completa.</p>
 
-        <div class="">
+            <h5>Para que sirve</h5>
+            <p>Borrar totalmente un proyecto, incluyendo todas sus tablas y registros.</p>
+            
+            <h5>Cuando NO usarlo</h5>
+            <p>Cuando solo quieres borrar una tabla.</p>
 
-        </div>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_drop_data_base.png" alt="">
+          </div>
 
-        <div class="">
+          <!-- USE -->
+          <div>
+            <h4>USE</h4>
+            <h5>¿qué es?</h5>
+            <p>Selecciona la base con la que vas a trabajar.</p>
 
-        </div>
+            <h5>Cuando es util</h5>
+            <p>Sin esto, MySQL no sabe en qué base quieres crear tablas o insertar datos.</p>
+            
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_use.png" alt="">
+          </div>
+          
+          <!-- SHOW DATABASE -->
+          <div>
+            <h4>SHOW DATABASES</h4>
+            <h5>¿qué es?</h5>
+            <p>Muestra todas las bases creadas.</p>
 
-        <div class="">
+            <h5>Para que sirve</h5>
+            <p>Ver si tu base se creó, verificar nombres o revisar cuántas bases hay.</p>
+            
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_show_database.png" alt="">
+          </div>
 
-        </div>
+          <!-- presentacion de comandos de tablas -->
+          <div>
+            <h3>Manejo de tablas (DDl)</h3>
+            <p>Son comandos para construir, modificar o eliminar tablas.</p>
+            <p>Las tablas son la estructura principal donde guardar datos.</p>
+          </div>
 
-      </article>
+          <div>
+            <h4>CREATE TABLE</h4>
+            <h5>¿qué es?</h5>
+            <p>Crea una tabla nueva con sus columnas, tipos de datos y reglas.</p>
+            <h5>Para que es importante</h5>
+            <p>Define cómo se guarda la información.</p>
+            <p>Una mala definición de tabla arruina todo el sistema.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_create_table.png" alt="">
+          </div>
+
+          <!-- DROP TABLE -->
+          <div>
+            <h4>DROP TABLE</h4>
+            <h5>Que es</h5>
+            <p>Elimina una tabla completa (estructura + registros).</p>
+            <h5>Cuando se usaa</h5>
+            <p>Cuando la tabla ya no servirá o te equivocaste al diseñarla.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_drop_table.png" alt="">
+          </div>
+
+          <!-- ALTER ADD -->
+          <div>
+            <h4>ALTER TABLE ADD</h4>
+            <h5>¿Qué es?</h5>
+            <p>Sirve para añadir una nueva columna a una tabla existente.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Permite ampliar la estructura de la tabla sin tener que recrearla.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_add.png" alt="Ejemplo ADD">
+          </div>
+
+          <!-- ALTER DROP COLUMN -->
+          <div>
+            <h4>ALTER TABLE DROP COLUMN</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para eliminar una columna de una tabla.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Se usa cuando una columna ya no es necesaria o está obsoleta.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_drop_colum.png" alt="Ejemplo DROP COLUMN">
+          </div>
+
+          <!-- ALTER MODIFY -->
+          <div>
+            <h4>ALTER TABLE MODIFY</h4>
+            <h5>¿Qué es?</h5>
+            <p>Permite cambiar el tipo de dato o atributos de una columna.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Se usa para ajustar la definición de una columna sin eliminarla.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_modify.png" alt="Ejemplo MODIFY">
+          </div>
+
+          <!-- ALTER CHANGE -->
+          <div>
+            <h4>ALTER TABLE CHANGE</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para renombrar una columna y redefinir su tipo de dato.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Se usa cuando quieres cambiar el nombre de una columna y su definición.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_change.png" alt="Ejemplo CHANGE">
+          </div>
+
+          <!-- ALTER RENAME TABLE -->
+          <div>
+            <h4>ALTER TABLE RENAME TO</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para cambiar el nombre de una tabla completa.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Se usa para reorganizar o actualizar la nomenclatura de tablas.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_rename_table_to.png" alt="Ejemplo RENAME">
+          </div>
+
+          <!-- ALTER ADD PRIMARY KEY -->
+          <div>
+            <h4>ALTER TABLE ADD CONSTRAINT PRIMARY KEY</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para definir una columna como clave primaria.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Asegura que los valores sean únicos y no nulos, identificando cada fila de manera única.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_add_constraint-primary-key.png" alt="Ejemplo PRIMARY KEY">
+          </div>
+
+          <!-- ALTER ADD FOREIGN KEY -->
+          <div>
+            <h4>ALTER TABLE ADD CONSTRAINT FOREIGN KEY</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para crear una relación entre dos tablas.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Garantiza que los valores de una columna existan en otra tabla, manteniendo integridad referencial.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_add_constraint-foreing-key.png" alt="Ejemplo FOREIGN KEY">
+          </div>
+
+          <!-- ALTER ADD UNIQUE -->
+          <div>
+            <h4>ALTER TABLE ADD CONSTRAINT UNIQUE</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para asegurar que los valores de una columna no se repitan.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Evita duplicados en columnas como correos electrónicos o nombres de usuario.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_add_contraint-unique.png" alt="Ejemplo UNIQUE">
+          </div>
+
+          <!-- ALTER ADD INDEX -->
+          <div>
+            <h4>ALTER TABLE ADD INDEX</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para crear un índice en una columna.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Optimiza la velocidad de búsqueda y consulta en la tabla.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_add-index.png" alt="Ejemplo INDEX">
+          </div>
+
+          <!-- ALTER DROP PRIMARY KEY -->
+          <div>
+            <h4>ALTER TABLE DROP PRIMARY KEY</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para eliminar la clave primaria de la tabla.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Permite quitar la restricción de identificación única y redefinir otra clave primaria si es necesario.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_drop_primary.png" alt="Ejemplo DROP PRIMARY KEY">
+          </div>
+
+          <!-- ALTER DROP FOREIGN KEY -->
+          <div>
+            <h4>ALTER TABLE DROP FOREIGN KEY</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para eliminar una clave foránea específica.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Rompe la relación entre tablas cuando ya no es necesaria o bloquea modificaciones.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_drop_foreing.png" alt="Ejemplo DROP FOREIGN KEY">
+          </div>
+
+          <!-- ALTER DROP UNIQUE (DROP INDEX) -->
+          <div>
+            <h4>ALTER TABLE ... DROP INDEX </h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando para eliminar un índice, incluyendo los índices UNIQUE.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Quita la restricción de unicidad o un índice para permitir duplicados o modificar columnas.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_alter_table_drop_index.png" alt="Ejemplo DROP UNIQUE">
+          </div>
+
+          <!-- TRUNCATE TABLE -->
+          <div>
+            <h4>TRUNCATE TABLE</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando que elimina todos los registros de una tabla de manera rápida.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Se usa para vaciar una tabla completa sin borrar su estructura ni sus columnas.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_truncate_table.png" alt="Ejemplo TRUNCATE">
+          </div>
+
+          <!-- SHOW TABLES -->
+          <div>
+            <h4>SHOW TABLES;</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando que lista todas las tablas existentes en la base de datos seleccionada.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Permite visualizar rápidamente qué tablas están disponibles dentro de la base de datos actual.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_show_tables.png" alt="">
+          </div>
+
+          <!-- DESCRIBE -->
+          <div>
+            <h4>DESCRIBE nombre_tabla;</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando que muestra la estructura de una tabla en MySQL.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Permite visualizar las columnas, tipos de datos, claves, valores por defecto y si aceptan NULL.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_describe.png" alt="Ejemplo DESCRIBE">
+          </div>
+          
+          <!-- PRESENTACION DE COMANDOS DML -->
+          <div>
+            <h3>Manipulacion de datos (DML)</h3>
+            <p>Comandos para insertar, actualizar, borrar y consultar información.</p>
+          </div>
+
+          <!-- INSERT -->
+          <div>
+            <h4>INSERT</h4>
+            <h5>Qué es</h5>
+            <p>Agrega nuevos registros a una tabla.</p>
+            <h5>Para qué sirve</h5>
+            <p>Guardar nuevos datos (clientes, ventas, productos, alumnos…).</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_insert.png" alt="">
+          </div>
+
+          <!-- UPDATE -->
+          <div>
+            <h4>UPDATE</h4>
+            <h5>Qué es</h5>
+            <p>Modifica registros existentes.</p>
+            <h5>Para qué sirve</h5>
+            <p>Actualizar nombres, precios, estados, direcciones, etc.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_update.png" alt="">
+          </div>
+
+          <!-- DELETE -->
+          <div>
+            <h4>DELETE</h4>
+            <h5>Qué es</h5>
+            <p>Borra registros de una tabla.</p>
+            <h5>Cuidado</h5>
+            <p>Sin WHERE borra todo.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_update.png" alt="">
+          </div>
+
+          <!-- SELECT -->
+          <div>
+            <h4>SELECT</h4>
+            <h5>Qué es</h5>
+            <p>Consulta datos.</p>
+            <p>Comando mas usado de SQL.</p>
+            <h5>Para que sirve</h5>
+            <p>El SELECT sirve para consultar y mostrar datos de una o varias columnas de una tabla.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_select.png" alt="">
+          </div>
+
+          <!-- SELECT CON WHERE -->
+          <div>
+            <h4>SELECT</h4>
+            <h5>Qué es</h5>
+            <p>Filtra resultados usando una condición.</p>
+            <h5>Para que sirve</h5>
+            <p>El SELECT con WHERE sirve para consultar datos de una tabla aplicando condiciones específicas.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_select_where.png" alt="">
+          </div>
+
+          <!-- ORDER BY -->
+          <div>
+            <h4>ORDER BY</h4>
+            <h5>Qué es</h5>
+            <p>Ordena resultados de forma ascendente o descendente.</p>
+            <h5>Para que sirve</h5>
+            <p>El ORDER BY sirve para ordenar los resultados de una consulta en forma ascendente o descendente.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_order_by.png" alt="">
+          </div>
+
+          <!-- GROUP BY -->
+          <div>
+            <h4>GROUP BY</h4>
+            <h5>Qué es</h5>
+            <p>Agrupa registros para resumir datos.</p>
+            <p>Combinado con funciones (COUNT, SUM, AVG, MIN, MAX y GROUP_CONCAT).</p>
+            <h5>Para que sirve</h5>
+            <p>El GROUP BY sirve para agrupar filas con valores iguales y aplicar funciones de agregación sobre cada grupo.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_order_by.png" alt="">
+          </div>
+          
+          <!-- HAVING -->
+          <div>
+            <h4>HAVING</h4>
+            <h5>Qué es</h5>
+            <p>AFiltra grupos después de agrupar.</p>
+            <h5>Para que sirve</h5>
+            <p>El HAVING sirve para filtrar los grupos creados con GROUP BY usando condiciones sobre funciones de agregación.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_order_by.png" alt="">
+          </div>
+
+          <!-- LIMIT -->
+          <div>
+            <h4>LIMIT</h4>
+            <h5>¿Qué es?</h5>
+            <p>Restringe la cantidad de filas devueltas.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para mostrar solo un número específico de resultados.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_limit.png" alt="">
+          </div>
+
+          <h3>Claves y restricciones para ordenar la informa</h3>
+
+          <!-- PRIMARY KEY-->
+          <div>
+            <h4>PRIMARY KEY</h4>
+            <h5>¿Qué es?</h5>
+            <p>Identifica de forma única cada registro.</p>
+            <h5>Reglas</h5>
+            <ul class="sql__notas--listas">
+              <li>
+                No se repite
+              </li>
+              <li>
+                No acepta null
+              </li>
+              <li>
+                Es obligatoria en toda tabla bien diseñada
+              </li>
+            </ul>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_primary_key.png" alt="">
+          </div>
+
+          <!-- FOREING KEY -->
+          <div>
+            <h4>FOREING KEY</h4>
+            <h5>¿Qué es?</h5>
+            <p>Crea una relación entre dos tablas.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Orden, consistencia y evitar datos incoherentes.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_foreing_key.png" alt="">
+          </div>
+
+          <!-- UNIQUE -->
+          <div>
+            <h4>UNIQUE</h4>
+            <h5>¿Qué es?</h5>
+            <p>Restricción que asegura que los valores en una columna no se repitan.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para mantener datos únicos en una columna y evitar duplicados.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_unique.png" alt="">
+          </div>
+
+          <!-- NOT NULL -->
+          <div>
+            <h4>NOT NULL</h4>
+            <h5>¿Qué es?</h5>
+            <p>Restricción que impide que una columna tenga valores nulos.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para asegurar que siempre se ingrese un valor en esa columna.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_not_null.png" alt="">
+          </div>
+
+          <!-- DEFAULT -->
+          <div>
+            <h4>DEFAULT</h4>
+            <h5>¿Qué es?</h5>
+            <p>Restricción que asigna un valor por defecto a una columna si no se especifica otro.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para asegurar que una columna tenga siempre un valor, incluso cuando no se ingresa ninguno.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_default.png" alt="">
+          </div>
+
+          <!-- CHECK -->
+          <div>
+            <h4>CHECK</h4>
+            <h5>¿Qué es?</h5>
+            <p>Restricción que valida que los valores de una columna cumplan una condición.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para asegurar reglas específicas en los datos, como rangos o valores permitidos.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_check.png" alt="">
+          </div>
+
+          <h3>Join (relacionar tablas)</h3>
+
+          <!-- INNER JOIN -->
+          <div>
+            <h4>INNER JOIN</h4>
+            <h5>¿Qué es?</h5>
+            <p>Cláusula que combina filas de dos tablas cuando existe coincidencia en una columna.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para consultar datos relacionados entre tablas, mostrando solo las coincidencias.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_inner_join.png" alt="">
+          </div>
+
+          <!-- LEFT JOIN -->
+          <div>
+            <h4>LEFT JOIN</h4>
+            <h5>¿Qué es?</h5>
+            <p>Cláusula que devuelve todas las filas de la tabla izquierda y las coincidencias de la derecha.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para consultar datos relacionados mostrando siempre la tabla principal, incluso sin coincidencias.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_left_join.png" alt="">
+          </div>
+
+          <!-- RIGHT JOIN -->
+          <div>
+            <h4>RIGHT JOIN</h4>
+            <h5>¿Qué es?</h5>
+            <p>Cláusula que devuelve todas las filas de la tabla derecha y las coincidencias de la izquierda.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para consultar datos relacionados mostrando siempre la tabla secundaria, incluso sin coincidencias.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_right_join.png" alt="">
+          </div>
+
+          <!-- FULL JOIN -->
+          <div>
+            <h4>FULL JOIN</h4>
+            <h5>¿Qué es?</h5>
+            <p>Cláusula que devuelve todas las filas cuando hay coincidencias en cualquiera de las dos tablas.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para consultar datos relacionados mostrando todos los registros, coincidan o no.</p>
+            <p>El siguiente ejemplo no funciona en MySQL pero si  en (PostgreSQL, Oracle, SQL Server, DB2)</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_ful_join.png" alt="">
+          </div>
+
+          <h3>Vistas e indices</h3>
+
+          <!-- CREATE VIEW -->
+          <div>
+            <h4>CREATE VIEW</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando que crea una vista, es decir, una consulta guardada como tabla virtual.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para simplificar consultas complejas y reutilizarlas como si fueran una tabla.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_create_view.png" alt="">
+          </div>
+
+          <!-- CREATE INDEX -->
+          <div>
+            <h4>CREATE INDEX</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando que crea un índice en una tabla para acelerar las búsquedas y consultas.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para mejorar el rendimiento de las consultas, evitando recorrer toda la tabla.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_index.png" alt="">
+          </div>
+
+          <h3>Funciones agregadas</h3>
+
+          <!-- COUNT -->
+          <div>
+            <h4>COUNT()</h4>
+            <h5>¿Qué es?</h5>
+            <p>Función que devuelve el número de filas.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para contar registros en una tabla o resultado.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_count.png" alt="">
+          </div>
+
+          <!-- SUM -->
+          <div>
+            <h4>SUM()</h4>
+            <h5>¿Qué es?</h5>
+            <p>Función que devuelve la suma de valores en una columna.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para calcular totales de datos numéricos.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_sum.png" alt="">
+          </div>
+
+          <!-- AVG -->
+          <div>
+            <h4>AVG()</h4>
+            <h5>¿Qué es?</h5>
+            <p>Función que devuelve el promedio de valores en una columna.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para obtener valores medios de datos numéricos.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_avg.png" alt="">
+          </div>
+
+          <!-- MIN -->
+          <div>
+            <h4>MIN()</h4>
+            <h5>¿Qué es?</h5>
+            <p>Función que devuelve el valor mínimo de una columna.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para identificar el dato más pequeño en un conjunto.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_min.png" alt="">
+          </div>
+
+          <!-- MAX -->
+          <div>
+            <h4>MAX()</h4>
+            <h5>¿Qué es?</h5>
+            <p>Función que devuelve el valor máximo de una columna.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Sirve para identificar el dato más grande en un conjunto.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_max.png" alt="">
+          </div>
+
+        </article>
+      </div>
     </section>
   </main>
 
