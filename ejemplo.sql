@@ -45,4 +45,8 @@ CREATE INDEX idx_nombre
 ON clientes (nombre);
 
 
+SELECT clientes.nombre, pedidos.fecha
+FROM clientes, pedidos
+WHERE clientes.id_cliente = pedidos.id_cliente;
+
 

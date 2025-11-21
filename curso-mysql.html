@@ -47,117 +47,306 @@
     
     <div class="notas__mysql">
       <aside class="mysql__aside">
-        <ul>
-          <li class="aside__link">
-            <details>
+        <ul class="aside__list">
+          <li class="aside__item">
+            <details class="aside__details">
               <summary>Introduccion <i class="fa-solid fa-plus"></i></summary>
-              <ul class="aside__sublink">
-                <li>
+              <ul class="aside__sublist">
+                <li class="aside__subitem">
                   <a href="#introduccion_1">¿Qué es una base datos?</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#introduccion_2">¿Dónde están las bases de datos?</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#introduccion_3">SGBD más conocidos</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#introduccion_4">¿Qué es un servidor de bases de dato?</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#introduccion_5">¿Que necesitamos para empezar?</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#introduccion_6">¿Qué es SQL?</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#introduccion_7">SQL permite</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#introduccion_8">¿Qué es una consulta SQL?</a>
                 </li>
               </ul>
             </details>
           </li>
 
-          <li class="aside__link">
-            <details>
+          <li class="aside__item">
+            <details class="aside__details">
               <summary>Abstraccion y modelado <i class="fa-solid fa-plus"></i></summary>
-              <ul class="aside__sublink">
-                <li>
+              <ul class="aside__sublist">
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado1">¿Qué es la Abstracción de Datos?</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado2">¿Qué es el Modelado de Datos?</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado3">Modelos principales</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado4">Componentes desde lo más básico</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado5">Cardinalidades</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado6">Tipos de datos comunes</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado7">Todos los tipos de datos</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado8">Primary y foreing key</a>
                 </li>
-                <li>
+                <li class="aside__subitem">
                   <a href="#abstraccionModelado9">Integridad de datos</a>
                 </li>
-                <li>
-                  <a href="#abstraccionModelado10">Integridad de datos</a>
+                <li class="aside__subitem">
+                  <a href="#abstraccionModelado10">Proceso desde cero</a>
                 </li>
               </ul>
             </details>
           </li>
 
-          <li class="aside__link">
-            <details>
+          <li class="aside__item">
+            <details class="aside__details">
               <summary>Comandos SQL <i class="fa-solid fa-plus"></i></summary>
-              <ul class="aside__sublink">
+              <ul class="aside__sublist">
                 <li>
-                  <a href="">DDL</a>
+                  <details>
+                    <summary>Manejo de bases de datos (DDL) <i class="fa-solid fa-plus"></i></summary>
+                    <ol>
+                      <li class="aside__subitem">
+                        <a href="#comando1">create database</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando2">drop database</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando3">use</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando4">show databases</a>
+                      </li>
+                    </ol>
+                  </details>
                 </li>
+
                 <li>
-                  <a href="">DML</a>
+                  <details>
+                    <summary>Manejo de tablas (DDL) <i class="fa-solid fa-plus"></i></summary>
+                    <ol>
+                      <li class="aside__subitem">
+                        <a href="#comando5">create table</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando6">show table</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando7">drop tabe</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando8">alter table add</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando9">alter table drop column</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando10">alter table modify</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando11">alter table change</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando12">alter table rename to</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando13">alter table add constraint primary key</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando14">alter tavle add constraint foreing key</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando15">alter table add constaint unique</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando16">alter table add index</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando17">alter table drop primary key</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando18">alter table drop foreing key</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando19">alter drop index</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando20">truncate tabled</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando21">describe</a>
+                      </li>
+                    </ol>
+                  </details>
+                </li>
+
+                <li>
+                  <details>
+                    <summary>Manipulacion de datos (DML) <i class="fa-solid fa-plus"></i></summary>
+                    <ol>
+                      <li class="aside__subitem">
+                        <a href="#comando22">insert</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando23">update</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando24">delete</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando25">select</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando26">select where</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando27">order by</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando28">group by</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando29">having</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando30">limit</a>
+                      </li>
+                    </ol>
+                  </details>
+                </li>
+
+                <li>
+                  <details>
+                    <summary>Caves y restricciones <i class="fa-solid fa-plus"></i></summary>
+                    <ol>
+                      <li class="aside__subitem">
+                        <a href="#comando31">primary key</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando32">foreing key</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando33">unique</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando34">not null</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando35">default</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando36">check</a>
+                      </li>
+                    </ol>
+                  </details>
+                </li>
+
+                <li>
+                  <details>
+                    <summary>Joins <i class="fa-solid fa-plus"></i></summary>
+                    <ol>
+                      <li class="aside__subitem">
+                        <a href="#comando37">inner join</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando38">left join</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando39">right join</a>
+                      </li>
+                      <li class="aside__subitem">
+                        <a href="#comando40">full join</a>
+                      </li>
+                    </ol>
+                  </details>
+                </li>
+
+                <li>
+                  <details>
+                    <summary>Vistas e indices <i class="fa-solid fa-plus"></i></summary>
+                    <ol>
+                      <li>
+                        <a href="#comando41">create view</a>
+                      </li>
+                      <li>
+                        <a href="#comando42">create index</a>
+                      </li>
+                    </ol>
+                  </details>
+                </li>
+
+                <li>
+                  <details>
+                    <summary>Funciones agregadas <i class="fa-solid fa-plus"></i></summary>
+                    <ol>
+                      <li>
+                        <a href="#comando43">count</a>
+                      </li>
+                      <li>
+                        <a href="#comando44">sum</a>
+                      </li>
+                      <li>
+                        <a href="#comando45">avg</a>
+                      </li>
+                      <li>
+                        <a href="#comando46">min</a>
+                      </li>
+                      <li>
+                        <a href="#comando47">max</a>
+                      </li>
+                    </ol>
+                  </details>
                 </li>
               </ul>
             </details>
           </li>
 
-          <li class="aside__link">
-            <details>
+          <li class="aside__item">
+            <details class="aside__details">
               <summary>Joins <i class="fa-solid fa-plus"></i></summary>
-              <ul class="aside__sublink">
-                <li>
-                  <a href="">¿Qué es un Join?</a>
+              <ul class="aside__sublist">
+                <li class="aside__subitem">
+                  <a href="#join1">¿Qué es un Join?</a>
                 </li>
-                <li>
-                  <a href="">Inner Join</a>
+                <li class="aside__subitem">
+                  <a href="#join2">Inner Join</a>
                 </li>
-                <li>
-                  <a href="">Left Join</a>
+                <li class="aside__subitem">
+                  <a href="#join3">Left Join</a>
                 </li>
-                <li>
-                  <a href="">Right Join</a>
+                <li class="aside__subitem">
+                  <a href="#join4">Right Join</a>
                 </li>
-                <li>
-                  <a href="">Full Join</a>
+                <li class="aside__subitem">
+                  <a href="#join5">Full Join</a>
                 </li>
               </ul>
             </details>
-            
           </li>
 
           <li class="aside__link">
-            <details>
+            <details class="aside__details">
             <summary>Subconsultas <i class="fa-solid fa-plus"></i></summary>
               <ul class="aside__sublink">
                 <li>
@@ -171,7 +360,7 @@
           </li>
 
           <li class="aside__link">
-            <details>
+            <details class="aside__details">
               <summary>Normalización <i class="fa-solid fa-plus"></i></summary>
               <ul class="aside__sublink">
                 <li>
@@ -190,8 +379,8 @@
             </details>
           </li>
 
-          <li>
-            <details>
+          <li class="aside__link">
+            <details class="aside__details">
               <summary>Dependencia transitiva <i class="fa-solid fa-plus"></i></summary>
               <ul  class="aside__sublink">
                 <li>
@@ -750,7 +939,7 @@
           </div>
 
           <!-- CREATEDATABASE -->
-          <div>
+          <div id="comando1">
             <h4>CREATE DATABASE</h4>
             <h5>¿qué es?</h5>
             <p>Crea una nueva bases en el servidor</p>
@@ -765,7 +954,7 @@
           </div>
 
           <!-- DROP DATABASE -->
-          <div>
+          <div id="comando2">
             <h4>DROP DATABASE</h4>
             <h5>¿qué es?</h5>
             <p>Elimina una base de datos completa.</p>
@@ -780,7 +969,7 @@
           </div>
 
           <!-- USE -->
-          <div>
+          <div id="comando3">
             <h4>USE</h4>
             <h5>¿qué es?</h5>
             <p>Selecciona la base con la que vas a trabajar.</p>
@@ -792,7 +981,7 @@
           </div>
           
           <!-- SHOW DATABASE -->
-          <div>
+          <div id="comando4">
             <h4>SHOW DATABASES</h4>
             <h5>¿qué es?</h5>
             <p>Muestra todas las bases creadas.</p>
@@ -810,7 +999,8 @@
             <p>Las tablas son la estructura principal donde guardar datos.</p>
           </div>
 
-          <div>
+          <!-- CREATE TABLE -->
+          <div id="comando5">
             <h4>CREATE TABLE</h4>
             <h5>¿qué es?</h5>
             <p>Crea una tabla nueva con sus columnas, tipos de datos y reglas.</p>
@@ -820,8 +1010,18 @@
             <img src="./imagenes/img_mysql/img_codigo_sql/sql_create_table.png" alt="">
           </div>
 
+          <!-- SHOW TABLES -->
+          <div id="comando6">
+            <h4>SHOW TABLES;</h4>
+            <h5>¿Qué es?</h5>
+            <p>Comando que lista todas las tablas existentes en la base de datos seleccionada.</p>
+            <h5>¿Para qué sirve?</h5>
+            <p>Permite visualizar rápidamente qué tablas están disponibles dentro de la base de datos actual.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_show_tables.png" alt="">
+          </div>
+
           <!-- DROP TABLE -->
-          <div>
+          <div id="comando7">
             <h4>DROP TABLE</h4>
             <h5>Que es</h5>
             <p>Elimina una tabla completa (estructura + registros).</p>
@@ -831,7 +1031,7 @@
           </div>
 
           <!-- ALTER ADD -->
-          <div>
+          <div id="comando8">
             <h4>ALTER TABLE ADD</h4>
             <h5>¿Qué es?</h5>
             <p>Sirve para añadir una nueva columna a una tabla existente.</p>
@@ -841,7 +1041,7 @@
           </div>
 
           <!-- ALTER DROP COLUMN -->
-          <div>
+          <div id="comando9">
             <h4>ALTER TABLE DROP COLUMN</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para eliminar una columna de una tabla.</p>
@@ -851,7 +1051,7 @@
           </div>
 
           <!-- ALTER MODIFY -->
-          <div>
+          <div id="comando10">
             <h4>ALTER TABLE MODIFY</h4>
             <h5>¿Qué es?</h5>
             <p>Permite cambiar el tipo de dato o atributos de una columna.</p>
@@ -861,7 +1061,7 @@
           </div>
 
           <!-- ALTER CHANGE -->
-          <div>
+          <div id="comando11">
             <h4>ALTER TABLE CHANGE</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para renombrar una columna y redefinir su tipo de dato.</p>
@@ -871,7 +1071,7 @@
           </div>
 
           <!-- ALTER RENAME TABLE -->
-          <div>
+          <div id="comando12">
             <h4>ALTER TABLE RENAME TO</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para cambiar el nombre de una tabla completa.</p>
@@ -881,7 +1081,7 @@
           </div>
 
           <!-- ALTER ADD PRIMARY KEY -->
-          <div>
+          <div id="comando13">
             <h4>ALTER TABLE ADD CONSTRAINT PRIMARY KEY</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para definir una columna como clave primaria.</p>
@@ -891,7 +1091,7 @@
           </div>
 
           <!-- ALTER ADD FOREIGN KEY -->
-          <div>
+          <div id="comando14">
             <h4>ALTER TABLE ADD CONSTRAINT FOREIGN KEY</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para crear una relación entre dos tablas.</p>
@@ -901,7 +1101,7 @@
           </div>
 
           <!-- ALTER ADD UNIQUE -->
-          <div>
+          <div id="comando15">
             <h4>ALTER TABLE ADD CONSTRAINT UNIQUE</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para asegurar que los valores de una columna no se repitan.</p>
@@ -911,7 +1111,7 @@
           </div>
 
           <!-- ALTER ADD INDEX -->
-          <div>
+          <div id="comando16">
             <h4>ALTER TABLE ADD INDEX</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para crear un índice en una columna.</p>
@@ -921,7 +1121,7 @@
           </div>
 
           <!-- ALTER DROP PRIMARY KEY -->
-          <div>
+          <div id="comando17">
             <h4>ALTER TABLE DROP PRIMARY KEY</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para eliminar la clave primaria de la tabla.</p>
@@ -931,7 +1131,7 @@
           </div>
 
           <!-- ALTER DROP FOREIGN KEY -->
-          <div>
+          <div id="comando18">
             <h4>ALTER TABLE DROP FOREIGN KEY</h4>
             <h5>¿Qué es?</h5>
             <p>Comando para eliminar una clave foránea específica.</p>
@@ -941,7 +1141,7 @@
           </div>
 
           <!-- ALTER DROP UNIQUE (DROP INDEX) -->
-          <div>
+          <div id="comando19">
             <h4>ALTER TABLE ... DROP INDEX </h4>
             <h5>¿Qué es?</h5>
             <p>Comando para eliminar un índice, incluyendo los índices UNIQUE.</p>
@@ -951,7 +1151,7 @@
           </div>
 
           <!-- TRUNCATE TABLE -->
-          <div>
+          <div id="comando20">
             <h4>TRUNCATE TABLE</h4>
             <h5>¿Qué es?</h5>
             <p>Comando que elimina todos los registros de una tabla de manera rápida.</p>
@@ -960,18 +1160,8 @@
             <img src="./imagenes/img_mysql/img_codigo_sql/sql_truncate_table.png" alt="Ejemplo TRUNCATE">
           </div>
 
-          <!-- SHOW TABLES -->
-          <div>
-            <h4>SHOW TABLES;</h4>
-            <h5>¿Qué es?</h5>
-            <p>Comando que lista todas las tablas existentes en la base de datos seleccionada.</p>
-            <h5>¿Para qué sirve?</h5>
-            <p>Permite visualizar rápidamente qué tablas están disponibles dentro de la base de datos actual.</p>
-            <img src="./imagenes/img_mysql/img_codigo_sql/sql_show_tables.png" alt="">
-          </div>
-
           <!-- DESCRIBE -->
-          <div>
+          <div id="comando21">
             <h4>DESCRIBE nombre_tabla;</h4>
             <h5>¿Qué es?</h5>
             <p>Comando que muestra la estructura de una tabla en MySQL.</p>
@@ -987,7 +1177,7 @@
           </div>
 
           <!-- INSERT -->
-          <div>
+          <div id="comando22">
             <h4>INSERT</h4>
             <h5>Qué es</h5>
             <p>Agrega nuevos registros a una tabla.</p>
@@ -997,7 +1187,7 @@
           </div>
 
           <!-- UPDATE -->
-          <div>
+          <div id="comando23">
             <h4>UPDATE</h4>
             <h5>Qué es</h5>
             <p>Modifica registros existentes.</p>
@@ -1007,7 +1197,7 @@
           </div>
 
           <!-- DELETE -->
-          <div>
+          <div id="comando24">
             <h4>DELETE</h4>
             <h5>Qué es</h5>
             <p>Borra registros de una tabla.</p>
@@ -1017,7 +1207,7 @@
           </div>
 
           <!-- SELECT -->
-          <div>
+          <div id="comando25">
             <h4>SELECT</h4>
             <h5>Qué es</h5>
             <p>Consulta datos.</p>
@@ -1028,8 +1218,8 @@
           </div>
 
           <!-- SELECT CON WHERE -->
-          <div>
-            <h4>SELECT</h4>
+          <div id="comando26">
+            <h4>SELECT WHERE</h4>
             <h5>Qué es</h5>
             <p>Filtra resultados usando una condición.</p>
             <h5>Para que sirve</h5>
@@ -1038,7 +1228,7 @@
           </div>
 
           <!-- ORDER BY -->
-          <div>
+          <div id="comando27">
             <h4>ORDER BY</h4>
             <h5>Qué es</h5>
             <p>Ordena resultados de forma ascendente o descendente.</p>
@@ -1048,7 +1238,7 @@
           </div>
 
           <!-- GROUP BY -->
-          <div>
+          <div id="comando28">
             <h4>GROUP BY</h4>
             <h5>Qué es</h5>
             <p>Agrupa registros para resumir datos.</p>
@@ -1059,7 +1249,7 @@
           </div>
           
           <!-- HAVING -->
-          <div>
+          <div id="comando29">
             <h4>HAVING</h4>
             <h5>Qué es</h5>
             <p>AFiltra grupos después de agrupar.</p>
@@ -1069,7 +1259,7 @@
           </div>
 
           <!-- LIMIT -->
-          <div>
+          <div id="comando30">
             <h4>LIMIT</h4>
             <h5>¿Qué es?</h5>
             <p>Restringe la cantidad de filas devueltas.</p>
@@ -1081,7 +1271,7 @@
           <h3>Claves y restricciones para ordenar la informa</h3>
 
           <!-- PRIMARY KEY-->
-          <div>
+          <div id="comando31">
             <h4>PRIMARY KEY</h4>
             <h5>¿Qué es?</h5>
             <p>Identifica de forma única cada registro.</p>
@@ -1101,7 +1291,7 @@
           </div>
 
           <!-- FOREING KEY -->
-          <div>
+          <div id="comando32">
             <h4>FOREING KEY</h4>
             <h5>¿Qué es?</h5>
             <p>Crea una relación entre dos tablas.</p>
@@ -1111,7 +1301,7 @@
           </div>
 
           <!-- UNIQUE -->
-          <div>
+          <div id="comando33">
             <h4>UNIQUE</h4>
             <h5>¿Qué es?</h5>
             <p>Restricción que asegura que los valores en una columna no se repitan.</p>
@@ -1121,7 +1311,7 @@
           </div>
 
           <!-- NOT NULL -->
-          <div>
+          <div id="comando34">
             <h4>NOT NULL</h4>
             <h5>¿Qué es?</h5>
             <p>Restricción que impide que una columna tenga valores nulos.</p>
@@ -1131,7 +1321,7 @@
           </div>
 
           <!-- DEFAULT -->
-          <div>
+          <div id="comando35">
             <h4>DEFAULT</h4>
             <h5>¿Qué es?</h5>
             <p>Restricción que asigna un valor por defecto a una columna si no se especifica otro.</p>
@@ -1141,7 +1331,7 @@
           </div>
 
           <!-- CHECK -->
-          <div>
+          <div id="comando36">
             <h4>CHECK</h4>
             <h5>¿Qué es?</h5>
             <p>Restricción que valida que los valores de una columna cumplan una condición.</p>
@@ -1153,7 +1343,7 @@
           <h3>Join (relacionar tablas)</h3>
 
           <!-- INNER JOIN -->
-          <div>
+          <div id="comando37">
             <h4>INNER JOIN</h4>
             <h5>¿Qué es?</h5>
             <p>Cláusula que combina filas de dos tablas cuando existe coincidencia en una columna.</p>
@@ -1163,7 +1353,7 @@
           </div>
 
           <!-- LEFT JOIN -->
-          <div>
+          <div id="comando38">
             <h4>LEFT JOIN</h4>
             <h5>¿Qué es?</h5>
             <p>Cláusula que devuelve todas las filas de la tabla izquierda y las coincidencias de la derecha.</p>
@@ -1173,7 +1363,7 @@
           </div>
 
           <!-- RIGHT JOIN -->
-          <div>
+          <div id="comando39">
             <h4>RIGHT JOIN</h4>
             <h5>¿Qué es?</h5>
             <p>Cláusula que devuelve todas las filas de la tabla derecha y las coincidencias de la izquierda.</p>
@@ -1183,7 +1373,7 @@
           </div>
 
           <!-- FULL JOIN -->
-          <div>
+          <div id="comando40">
             <h4>FULL JOIN</h4>
             <h5>¿Qué es?</h5>
             <p>Cláusula que devuelve todas las filas cuando hay coincidencias en cualquiera de las dos tablas.</p>
@@ -1196,7 +1386,7 @@
           <h3>Vistas e indices</h3>
 
           <!-- CREATE VIEW -->
-          <div>
+          <div id="comando41">
             <h4>CREATE VIEW</h4>
             <h5>¿Qué es?</h5>
             <p>Comando que crea una vista, es decir, una consulta guardada como tabla virtual.</p>
@@ -1206,7 +1396,7 @@
           </div>
 
           <!-- CREATE INDEX -->
-          <div>
+          <div id="comando42">
             <h4>CREATE INDEX</h4>
             <h5>¿Qué es?</h5>
             <p>Comando que crea un índice en una tabla para acelerar las búsquedas y consultas.</p>
@@ -1218,7 +1408,7 @@
           <h3>Funciones agregadas</h3>
 
           <!-- COUNT -->
-          <div>
+          <div id="comando43">
             <h4>COUNT()</h4>
             <h5>¿Qué es?</h5>
             <p>Función que devuelve el número de filas.</p>
@@ -1228,7 +1418,7 @@
           </div>
 
           <!-- SUM -->
-          <div>
+          <div id="comando44">
             <h4>SUM()</h4>
             <h5>¿Qué es?</h5>
             <p>Función que devuelve la suma de valores en una columna.</p>
@@ -1238,7 +1428,7 @@
           </div>
 
           <!-- AVG -->
-          <div>
+          <div id="comando45">
             <h4>AVG()</h4>
             <h5>¿Qué es?</h5>
             <p>Función que devuelve el promedio de valores en una columna.</p>
@@ -1248,7 +1438,7 @@
           </div>
 
           <!-- MIN -->
-          <div>
+          <div id="comando46">
             <h4>MIN()</h4>
             <h5>¿Qué es?</h5>
             <p>Función que devuelve el valor mínimo de una columna.</p>
@@ -1258,7 +1448,7 @@
           </div>
 
           <!-- MAX -->
-          <div>
+          <div id="comando47">
             <h4>MAX()</h4>
             <h5>¿Qué es?</h5>
             <p>Función que devuelve el valor máximo de una columna.</p>
@@ -1268,6 +1458,144 @@
           </div>
 
         </article>
+        <!-- FIN DE LA SECCION DE LOS COMANODS BASICOS DE SQL USANDO MYSQL -->
+
+        <!-- INICION DE LA SECCION DE LOS JOIN -->
+        <article>
+          <h2>Join</h2>
+          
+          <!-- QUE ES UN OIN -->
+          <div id="join1">
+            <h3>¿Qué es un join?</h3>
+            <p>Un JOIN en bases de datos es una operación que permite combinar filas de dos o más tablas en función de una condición relacionada, normalmente a través de una columna común (como una clave primaria y una clave foránea).</p>
+            <h4>Consepto basicos</h4>
+            <ul class="sql__notas--listas">
+              <li>
+                Join = unir informacion de distintas tablas para pbtener un solo resultado
+              </li>
+              <li>
+                Se basa en una condicion de coinciddencia (ejemplo: id_cliente en la tabla clientes y id_cliente en la tabla pedidos)
+              </li>
+              <li>
+                el resultado es una tabla temporal que muestra datos combinados
+              </li>
+            </ul>
+            <h4>Tipos principales de Join</h4>
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>Tipo de Join</th>
+                  <th>Que devueve</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Inner Join</td>
+                  <td>Solo las filas que tienen coincidencia en ambas tablas.</td>
+                </tr>
+                <tr>
+                  <td>Left Join</td>
+                  <td>Todas las filas de la tabla izquierda y las coincidencias de la derecha (si no hay coincidencia, se rellena con NULL).</td>
+                </tr>
+                <tr>
+                  <td>Right Join</td>
+                  <td>Todas las filas de la tabla derecha y las coincidencias de la izquierda.</td>
+                </tr>
+                <tr>
+                  <td>Full Join</td>
+                  <td>Todas las filas de ambas tablas, coincidan o no (rellena con NULL donde no hay coincidencia).</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="img_joins">
+              <img src="./imagenes/img_mysql/inner join.webp" alt="">
+              <img src="./imagenes/img_mysql/left join.webp" alt="">
+              <img src="./imagenes/img_mysql/right join.webp" alt="">
+              <img src="./imagenes/img_mysql/full join.webp" alt="">
+            </div>
+          </div>
+
+          <!-- INNER JOIN -->
+          <div id="join2">
+            <h3>Inner Join</h3>
+            <p>En la sentencia inner joun ski se muestran los registros que coinciden tanto de la tabla "A" como de la tabla "B".</p>
+            <p>Existen dos formas de declararlo comun:</p>
+            <ul class="sql__notas--listas">
+              <li>
+                Forma implicita
+              </li>
+              <li>
+                Forma explicita
+              </li>
+            </ul>
+            <h5>Inner Join implicito</h5>
+            <p>Un INNER JOIN implícito es una forma de escribir un INNER JOIN en SQL sin usar directamente la palabra clave JOIN. </p>
+            <h5>Definicion</h5>
+            <ul class="sql__notas--listas">
+              <li>
+                Se llama implícito porque la unión entre tablas se hace en la cláusula FROM, separando las tablas por comas, y la condición de unión se especifica en la cláusula WHERE.
+              </li>
+              <li>
+                Es equivalente a un INNER JOIN explícito, pero menos claro y hoy en día se considera una práctica obsoleta porque puede generar confusión.
+              </li>
+            </ul>
+            <img src="./imagenes/img_mysql/inner_join_implicito.png" alt="">
+            <h5>Inner Join explicito</h5>
+            <p>Un INNER JOIN explícito es una forma de escribir un INNER JOIN en SQL usando directamente la palabra clave JOIN junto con la condición en ON.</p>
+            <p>Un INNER JOIN explícito es la forma moderna y recomendada de escribir un JOIN en SQL.</p>
+            <h5>Definicion</h5>
+            <ul class="sql__notas--listas">
+              <li>
+                Se llama explícito porque se usa directamente la palabra clave INNER JOIN en la cláusula FROM.
+              </li>
+              <li>
+                La condición de unión se coloca en la cláusula ON, separando claramente la lógica de unión de los filtros (WHERE)
+              </li>
+              <li>
+                Es más legible, mantenible y estándar que la forma implícita.
+              </li>
+            </ul>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_inner_join.png" alt="">
+          </div>
+
+          <!-- LEFT JOIN -->
+          <div id="join3">
+            <h3>Left Join</h3>
+            <p>Un RIGHT JOIN en SQL es una operación que devuelve todas las filas de la tabla derecha y solo las coincidencias de la tabla izquierda. Si no existe coincidencia en la tabla izquierda, los valores se rellenan con NULL.</p>
+            <h4>Definicion</h4>
+            <p>Un RIGHT JOIN es una forma de unir tablas en SQL que asegura que la tabla de la derecha siempre aparece completa en el resultado, mientras que la izquierda aporta solo las filas coincidentes.</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_left_join.png" alt="">
+          </div>
+
+          <!-- RIGHT JOIN -->
+          <div id="join4">
+            <h3>Right Join</h3>
+            <p>Un RIGHT JOIN es un tipo de unión en SQL que devuelve todas las filas de la tabla derecha y solo las coincidencias de la tabla izquierda. Si no hay coincidencia en la tabla izquierda, los valores se muestran como NULL</p>
+            <h4>Definicion</h4>
+            <p>Un RIGHT JOIN asegura que la tabla de la derecha siempre aparece completa en el resultado, mientras que la izquierda aporta únicamente las filas coincidentes</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_right_join.png" alt="">
+          </div>
+
+          <!-- FULL JOIN -->
+          <div id="join5">
+            <h3>Full Join</h3>
+            <p>Un FULL JOIN <span class="palabra__clave">(también llamado FULL OUTER JOIN)</span> en SQL es una operación que devuelve todas las filas de ambas tablas, coincidan o no en la condición de unión.</p>
+            <h4>Definicion</h4>
+            <p>Un FULL JOIN asegura que la tabla izquierda y la tabla derecha aparecen completas en el resultado.</p>
+            <ul class="sql__notas--listas">
+              <li>
+                Si hay coincidencia en la condición, se muestran los datos combinados.
+              </li>
+              <li>
+                Si no hay coincidencia, la parte faltante se rellena con NULL.
+              </li>
+            </ul>
+            <p>El siguiente ejemlo no funciona en MySQl, pero si  en (PostgreSQL, Oracle, SQL Server, DB2).</p>
+            <img src="./imagenes/img_mysql/img_codigo_sql/sql_ful_join.png" alt="">
+          </div>
+        </article>
+        <!-- FIN DE LA SECCION DE JOIN -->
+
       </div>
     </section>
   </main>
