@@ -345,58 +345,94 @@
             </details>
           </li>
 
-          <li class="aside__link">
+          <li class="aside__item">
             <details class="aside__details">
             <summary>Subconsultas <i class="fa-solid fa-plus"></i></summary>
-              <ul class="aside__sublink">
-                <li>
-                  <a href="">¿Qué son las subconsultas?</a>
+              <ul class="aside__sublist">
+                <li class="aside__subitem">
+                  <a href="#subconsulta1">¿Qué es una subconsulta?</a>
                 </li>
-                <li>
-                  <a href="">Reglas para una subconsulta</a>
+                <li class="aside__subitem">
+                  <a href="#subconsulta2">¿Para qué sirven las subconsultas?</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta3">Tipos generales de subconsultas</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta4">Tipos según su resultado</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta5">Subconsultas correlacionadas</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta6">Subconsultas no correlacionadas</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta7">Subconsultas con operadores especiales</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta8">Subconsultas y funciones agregadas</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta9">Comparación: Subconsulta vs JOIN</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta10">Errores comunes</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta11">Buenas prácticas</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#subconsulta12">Resumen final</a>
                 </li>
               </ul>
             </details>
           </li>
 
-          <li class="aside__link">
+          <li class="aside__item">
             <details class="aside__details">
               <summary>Normalización <i class="fa-solid fa-plus"></i></summary>
-              <ul class="aside__sublink">
-                <li>
-                  <a href="">¿Qué es la normalización</a>
+              <ul class="aside__sublist">
+                <li class="aside__subitem">
+                  <a href="#normalizacion1">¿Qué es la normalización</a>
                 </li>
-                <li>
-                  <a href="">Forma normal 1 (1FN)</a>
+                <li class="aside__subitem">
+                  <a href="#normalizacion2">Forma normal 1 (1FN)</a>
                 </li>
-                <li>
-                  <a href="">Forma normal 2 (2FN)</a>
+                <li class="aside__subitem">
+                  <a href="normalizacion3">Forma normal 2 (2FN)</a>
                 </li>
-                <li>
-                  <a href="">Forma normal 3 (3FN)</a>
+                <li class="aside__subitem">
+                  <a href="normalizacion4">Forma normal 3 (3FN)</a>
                 </li>
               </ul>
             </details>
           </li>
 
-          <li class="aside__li">
+          <li class="aside__item">
             <details class="aside__details">
               <summary>Dependencia transitiva <i class="fa-solid fa-plus"></i></summary>
-              <ul  class="aside__sublink">
-                <li>
-                  <a href="">¿Qué es una dependencia transitiva</a>
+              <ul class="aside__sublist">
+                <li class="aside__subitem">
+                  <a href="#dependenciaTransitiva1">En matematica y logica</a>
                 </li>
-                <li>
-                  <a href="">¿Hasta que forma llegar?</a>
+                <li class="aside__subitem">
+                  <a href="#dependenciaTransitiva2">En bases de datos</a>
                 </li>
-                <li>
-                  <a href="">¿Y la 4FN y las otras?</a>
+                <li class="aside__subitem">
+                  <a href="#dependenciaTransitiva3">Eliminar dependencia transitiva</a>
                 </li>
-                <li>
-                  <a href="">Formas normales mas comunes</a>
+                <li class="aside__subitem">
+                  <a href="#dependenciaTransitiva4">¿Hasta que forma llegar?</a>
                 </li>
-                <li>
-                  <a href="">¿Cuando se usan?</a>
+                <li class="aside__subitem">
+                  <a href="#dependenciaTransitiva5">¿Y la 4FN, 5FN y 6FN?</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#dependenciaTransitiva6">Formas normales más comunes</a>
+                </li>
+                <li class="aside__subitem">
+                  <a href="#dependenciaTransitiva7">¿Cuándo se usan?</a>
                 </li>
             </details>
             </ul>
@@ -586,7 +622,6 @@
             </table>
           </div>
         </article>
-        <!-- FIN DE LA SECCION DE INTRODUCCION -->
 
         <!-- INICIO DE LA SECCION DE ABSTRACCION Y MODELADO DE DATOS -->
         <article>
@@ -926,7 +961,6 @@
             </ol>
           </div>
         </article>
-        <!-- fin de la seccion de abstraccion y modelado de datos -->
 
         <!-- INICIO DE LA SECCION DE LOS COMANDOS BASICOS DE SQL USANDO MYSQL -->
         <article>
@@ -1458,7 +1492,6 @@
           </div>
 
         </article>
-        <!-- FIN DE LA SECCION DE LOS COMANODS BASICOS DE SQL USANDO MYSQL -->
 
         <!-- INICION DE LA SECCION DE LOS JOIN -->
         <article>
@@ -1594,238 +1627,574 @@
             <img src="./imagenes/img_mysql/img_codigo_sql/sql_ful_join.png" alt="">
           </div>
         </article>
-        <!-- FIN DE LA SECCION DE JOIN -->
 
         <!-- INICIO DE LA SECCION DE SUBCONSULTAS -->
         <article>
           <h2>Subconsultas</h2>
 
-        <div>
-          <h3>¿Qué es una subconsulta?</h3>
-          <p>Una subconsulta es una consulta SQL que se ejecuta dentro de otra consulta mayor. Sirve para obtener datos que dependen de otro resultado y puede devolver un valor, una fila, una columna o una tabla completa.</p>
-        </div>
+          <div id="subconsulta1">
+            <h3>¿Qué es una subconsulta?</h3>
+            <p>Una subconsulta es una consulta SQL que se ejecuta dentro de otra consulta mayor. Sirve para obtener datos que dependen de otro resultado y puede devolver un valor, una fila, una columna o una tabla completa.</p>
+          </div>
 
-        <div>
-          <h3>¿Para qué sirven las subconsultas?</h3>
-          <p>Permiten filtrar datos usando resultados dinámicos, comparar valores derivados, crear listas para IN, generar tablas temporales lógicas y construir condiciones complejas.</p>
-          <ul class="sql__notas--listas">
-            <li>Filtrar datos con resultados calculados.</li>
-            <li>Comparar valores contra datos dinámicos.</li>
-            <li>Crear listas de valores para IN.</li>
-            <li>Construir tablas temporales lógicas.</li>
-            <li>Resolver condiciones avanzadas.</li>
-          </ul>
-        </div>
+          <div id="subconsulta2">
+            <h3>¿Para qué sirven las subconsultas?</h3>
+            <p>Permiten filtrar datos usando resultados dinámicos, comparar valores derivados, crear listas para IN, generar tablas temporales lógicas y construir condiciones complejas.</p>
+            <ul class="sql__notas--listas">
+              <li>Filtrar datos con resultados calculados.</li>
+              <li>Comparar valores contra datos dinámicos.</li>
+              <li>Crear listas de valores para IN.</li>
+              <li>Construir tablas temporales lógicas.</li>
+              <li>Resolver condiciones avanzadas.</li>
+            </ul>
+          </div>
 
-        <div>
-          <h3>Tipos generales de subconsultas</h3>
-          <h4>Subconsultas en WHERE</h4>
-          <p>Se usan para filtrar datos usando el resultado de otra consulta. Pueden devolver uno o varios valores.</p>
-        
-          <h4>Subconsultas en SELECT</h4>
-          <p>Se ejecutan para cada fila del SELECT externo y sirven para mostrar valores calculados.</p>
-        
-          <h4>Subconsultas en FROM</h4>
-          <p>Conocidas como tablas derivadas, actúan como una tabla temporal que solo existe dentro de la consulta.</p>
-        
-          <h4>Subconsultas en HAVING</h4>
-          <p>Se usan para comparar valores agregados con resultados obtenidos dinámicamente.</p>
-        </div>
+          <div id="subconsulta3">
+            <h3>Tipos generales de subconsultas</h3>
+            <h4>Subconsultas en WHERE</h4>
+            <p>Se usan para filtrar datos usando el resultado de otra consulta. Pueden devolver uno o varios valores.</p>
+          
+            <h4>Subconsultas en SELECT</h4>
+            <p>Se ejecutan para cada fila del SELECT externo y sirven para mostrar valores calculados.</p>
+          
+            <h4>Subconsultas en FROM</h4>
+            <p>Conocidas como tablas derivadas, actúan como una tabla temporal que solo existe dentro de la consulta.</p>
+          
+            <h4>Subconsultas en HAVING</h4>
+            <p>Se usan para comparar valores agregados con resultados obtenidos dinámicamente.</p>
+          </div>
 
-        <div>
-          <h3>Tipos según su resultado</h3>
-          <h4>Subconsultas escalares</h4>
-          <p>Devuelven un solo valor y pueden usarse en SELECT, WHERE y HAVING.</p>
-        
-          <h4>Subconsultas que devuelven una columna</h4>
-          <p>Retornan listas de valores, usadas con IN, ANY o ALL.</p>
-        
-          <h4>Subconsultas que devuelven tablas completas</h4>
-          <p>Son las que se utilizan dentro del FROM para crear tablas derivadas temporales.</p>
-        </div>
+          <div id="subconsulta4">
+            <h3>Tipos según su resultado</h3>
+            <h4>Subconsultas escalares</h4>
+            <p>Devuelven un solo valor y pueden usarse en SELECT, WHERE y HAVING.</p>
+          
+            <h4>Subconsultas que devuelven una columna</h4>
+            <p>Retornan listas de valores, usadas con IN, ANY o ALL.</p>
+          
+            <h4>Subconsultas que devuelven tablas completas</h4>
+            <p>Son las que se utilizan dentro del FROM para crear tablas derivadas temporales.</p>
+          </div>
 
-        <div>
-          <h3>Subconsultas correlacionadas</h3>
-          <p>Dependen de la fila actual de la consulta externa, ejecutándose una vez por cada fila. Son más lentas pero permiten comparaciones avanzadas y filtrados específicos.</p>
-        </div>
+          <div id="subconsulta5">
+            <h3>Subconsultas correlacionadas</h3>
+            <p>Dependen de la fila actual de la consulta externa, ejecutándose una vez por cada fila. Son más lentas pero permiten comparaciones avanzadas y filtrados específicos.</p>
+          </div>
 
-        <div>
-          <h3>Subconsultas no correlacionadas</h3>
-          <p>No dependen de la consulta externa. Se ejecutan primero y luego se usa su resultado. Son más rápidas y más usadas.</p>
-        </div>
+          <div id="subconsulta6">
+            <h3>Subconsultas no correlacionadas</h3>
+            <p>No dependen de la consulta externa. Se ejecutan primero y luego se usa su resultado. Son más rápidas y más usadas.</p>
+          </div>
 
-        <div>
-          <h3>Subconsultas con operadores especiales</h3>
-          <h4>IN</h4>
-          <p>Se utiliza cuando la subconsulta devuelve una lista de valores.</p>
-        
-          <h4>EXISTS</h4>
-          <p>Evalúa si existe al menos una fila que cumpla la condición.</p>
-        
-          <h4>ANY</h4>
-          <p>La condición se cumple si es verdadera para al menos uno de los valores devueltos.</p>
-        
-          <h4>ALL</h4>
-          <p>La condición debe cumplirse para todos los valores devueltos por la subconsulta.</p>
-        </div>
+          <div id="subconsulta7">
+            <h3>Subconsultas con operadores especiales</h3>
+            <h4>IN</h4>
+            <p>Se utiliza cuando la subconsulta devuelve una lista de valores.</p>
+          
+            <h4>EXISTS</h4>
+            <p>Evalúa si existe al menos una fila que cumpla la condición.</p>
+          
+            <h4>ANY</h4>
+            <p>La condición se cumple si es verdadera para al menos uno de los valores devueltos.</p>
+          
+            <h4>ALL</h4>
+            <p>La condición debe cumplirse para todos los valores devueltos por la subconsulta.</p>
+          </div>
 
-        <div>
-          <h3>Subconsultas y funciones agregadas</h3>
-          <p>Permiten comparar datos actuales con valores agregados como SUM, COUNT, MAX, MIN o AVG. Son esenciales para análisis y reportes avanzados.</p>
-        </div>
+          <div id="subconsulta8">
+            <h3>Subconsultas y funciones agregadas</h3>
+            <p>Permiten comparar datos actuales con valores agregados como SUM, COUNT, MAX, MIN o AVG. Son esenciales para análisis y reportes avanzados.</p>
+          </div>
 
-        <div>
-          <h3>Comparación: Subconsulta vs JOIN</h3>
-          <h4>¿Cuándo usar subconsultas?</h4>
-          <ul class="sql__notas--listas">
-            <li>Cuando necesitas resultados calculados.</li>
-            <li>Cuando buscas filtros complejos.</li>
-            <li>Cuando no necesitas todas las columnas de otra tabla.</li>
-            <li>Cuando quieres evitar duplicados.</li>
-          </ul>
-        
-          <h4>¿Cuándo usar JOIN?</h4>
-          <ul class="sql__notas--listas">
-            <li>Cuando necesitas combinar columnas de varias tablas.</li>
-            <li>Cuando quieres mostrar datos relacionados.</li>
-            <li>Cuando el rendimiento es crítico.</li>
-          </ul>
-        </div>
+          <div id="subconsulta9">
+            <h3>Comparación: Subconsulta vs JOIN</h3>
+            <h4>¿Cuándo usar subconsultas?</h4>
+            <ul class="sql__notas--listas">
+              <li>Cuando necesitas resultados calculados.</li>
+              <li>Cuando buscas filtros complejos.</li>
+              <li>Cuando no necesitas todas las columnas de otra tabla.</li>
+              <li>Cuando quieres evitar duplicados.</li>
+            </ul>
+          
+            <h4>¿Cuándo usar JOIN?</h4>
+            <ul class="sql__notas--listas">
+              <li>Cuando necesitas combinar columnas de varias tablas.</li>
+              <li>Cuando quieres mostrar datos relacionados.</li>
+              <li>Cuando el rendimiento es crítico.</li>
+            </ul>
+          </div>
 
-        <div>
-          <h3>Errores comunes</h3>
-          <ul class="sql__notas--listas">
-            <li>Usar subconsultas cuando un JOIN sería más simple.</li>
-            <li>Devolver varias columnas cuando el operador solo permite una.</li>
-            <li>Usar subconsultas correlacionadas innecesariamente.</li>
-            <li>Usar IN con miles de resultados (mejor EXISTS).</li>
-            <li>No usar alias en tablas derivadas.</li>
-          </ul>
-        </div>
+          <div id="subconsulta10">
+            <h3>Errores comunes</h3>
+            <ul class="sql__notas--listas">
+              <li>Usar subconsultas cuando un JOIN sería más simple.</li>
+              <li>Devolver varias columnas cuando el operador solo permite una.</li>
+              <li>Usar subconsultas correlacionadas innecesariamente.</li>
+              <li>Usar IN con miles de resultados (mejor EXISTS).</li>
+              <li>No usar alias en tablas derivadas.</li>
+            </ul>
+          </div>
 
-        <div>
-          <h3>Buenas prácticas</h3>
-          <ul class="sql__notas--listas">
-            <li>Úsalas solo si simplifican la consulta.</li>
-            <li>Prefiere escalares o listas sobre correlacionadas.</li>
-            <li>Asigna alias claros a subconsultas en FROM.</li>
-            <li>Evita usar demasiados niveles de subconsultas.</li>
-          </ul>
-        </div>
+          <div id="subconsulta11">
+            <h3>Buenas prácticas</h3>
+            <ul class="sql__notas--listas">
+              <li>Úsalas solo si simplifican la consulta.</li>
+              <li>Prefiere escalares o listas sobre correlacionadas.</li>
+              <li>Asigna alias claros a subconsultas en FROM.</li>
+              <li>Evita usar demasiados niveles de subconsultas.</li>
+            </ul>
+          </div>
 
-        <div>
-          <h3>Resumen final</h3>
-          <p>Las subconsultas permiten resolver problemas donde se necesitan datos derivados, filtros dinámicos o análisis complejos. Son esenciales para SQL profesional y se combinan muy bien con funciones agregadas, operadores especiales y condiciones avanzadas.</p>
-        </div>
-
-
+          <div id="subconsulta12">
+            <h3>Resumen final</h3>
+            <p>Las subconsultas permiten resolver problemas donde se necesitan datos derivados, filtros dinámicos o análisis complejos. Son esenciales para SQL profesional y se combinan muy bien con funciones agregadas, operadores especiales y condiciones avanzadas.</p>
+          </div>
         </article>
 
+        <!-- INICION DE LA SECCION DE NORMALIZACION -->
         <article>
           <h2>La normalizacion</h2>
-          <div>
+          <div id="normalizacion1">
             <h3>¿Qué es la normalización?</h3>
-            <p>La normalización es un proceso que organiza los datos dentro de una base de datos para eliminar redundancias, evitar errores y asegurar que la información esté bien estructurada. Su objetivo principal es garantizar que cada dato esté en el lugar correcto, sin duplicados y con relaciones claras.</p>
-          </div>
-
-          <div>
-            <h3>¿Para qué sirve la normalización?</h3>
-            <p>La normalización evita información repetida, mantiene coherencia entre tablas, reduce inconsistencias y mejora el rendimiento del sistema al organizar correctamente la estructura de la base.</p>
+            <p>La normalización es un proceso aplicado al diseño de bases de datos relacionales para:</p>
             <ul class="sql__notas--listas">
-              <li>Evitar duplicación innecesaria de datos.</li>
-              <li>Reducir problemas de actualización.</li>
-              <li>Asegurar que cada dato tenga un propósito claro.</li>
-              <li>Separar correctamente las entidades.</li>
-              <li>Crear relaciones lógicas y bien definidas.</li>
+              <li>Eliminar redundancias de datos.</li>
+              <li>Evitar anomalías en inserción, actualización y eliminación.</li>
+              <li>Garantizar la integridad de la información.</li>
+            </ul>
+            <p>Fue propuesta por Edgar F. Codd, creador del modelo relacional.</p>
+          </div>
+        
+          <div id="normalizacion2">
+            <h3>Forma Normal 1 (1FN)</h3>
+            <p>Garantiza que cada columna tenga valores atómicos (sin listas ni conjuntos). Cada celda debe contener un único dato y cada columna debe tener un nombre único.</p>
+          
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>id_empleado</th>
+                  <th>nombre</th>
+                  <th>departamento</th>
+                  <th>idioma</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Ana Gomez</td>
+                  <td>RRHH</td>
+                  <td>Ingles, Frances</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Juan Perez</td>
+                  <td>Sistemas</td>
+                  <td>Ingles</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Laura Diaz</td>
+                  <td>Marketing</td>
+                  <td>Aleman, Ingles, Portugues</td>
+                </tr>
+              </tbody>
+            </table>
+          
+            <p>Problemas:</p>
+            <ul class="sql__notas--listas">
+              <li>Idiomas en lista <i class="bi bi-arrow-right"></i> no son atómicos.</li>
+              <li>Posibles errores de escritura o inconsistencias.</li>
             </ul>
           </div>
-
-          <div>
-            <h3>Reglas clave antes de normalizar</h3>
-            <p>Antes de aplicar las formas normales, la tabla debe representar una sola entidad, tener una clave primaria válida y todos los datos deben estar relacionados con esa entidad.</p>
-            <ul class="sql__notas--listas">
-              <li>La tabla debe tener clave primaria.</li>
-              <li>No debe mezclar varias entidades en una misma tabla.</li>
-              <li>Los atributos deben describir solo a la entidad principal.</li>
+        
+          <div id="normalizacion3">
+            <h3>Forma Normal 2 (2FN)</h3>
+            <p>Elimina dependencias parciales: los atributos no clave deben depender directamente de la clave primaria. Solo aplica cuando la clave primaria es compuesta.</p>
+          
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>id_empleado</th>
+                  <th>nombre</th>
+                  <th>departamento</th>
+                  <th>idioma</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Ana Gomez</td>
+                  <td>RRHH</td>
+                  <td>Ingles</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>Ana Gomez</td>
+                  <td>RRHH</td>
+                  <td>Frances</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Juan Perez</td>
+                  <td>Sistemas</td>
+                  <td>Ingles</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Laura Diaz</td>
+                  <td>Marketing</td>
+                  <td>Aleman</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Laura Diaz</td>
+                  <td>Marketing</td>
+                  <td>Ingles</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Laura Diaz</td>
+                  <td>Marketing</td>
+                  <td>Portugues</td>
+                </tr>
+              </tbody>
+            </table>
+          
+            <p>Condiciones:</p>
+            <ul>
+              <li>Todos los atributos deben ser atómicos.</li>
+              <li>No se permiten listas dentro de una columna.</li>
+            </ul>
+          
+            <p>Problemas:</p>
+            <ul>
+              <li>Redundancia de nombre y departamento por empleado.</li>
+              <li>Escalabilidad limitada si se agregan más atributos.</li>
             </ul>
           </div>
-
-          <div>
-            <h3>1ª Forma Normal (1FN)</h3>
-            <p>Una tabla está en 1FN cuando todos sus datos son atómicos, sin campos repetidos y sin grupos de datos dentro de una misma celda.</p>
+        
+          <div id="normalizacion4">
+            <h3>Forma Normal 3 (3FN)</h3>
+            <p>Elimina las dependencias transitivas: los atributos no clave solo pueden depender de la clave primaria, no de otros campos no clave.</p>
+          
+            <p><strong>Condiciones:</strong></p>
+            <ul>
+              <li>La tabla ya debe estar en 1FN y 2FN.</li>
+              <li>Todo atributo no clave debe depender únicamente de la clave primaria.</li>
+              <li>Se eliminan dependencias parciales si la clave es compuesta.</li>
+            </ul>
+          
+            <p>Ejemplo de la tabla inicial (antes de 3FN):</p>
+          
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>id_empleado</th>
+                  <th>nombre</th>
+                  <th>departamento</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Ana Gomez</td>
+                  <td>RRHH</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Juan Perez</td>
+                  <td>Sistemas</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Laura Diaz</td>
+                  <td>Marketing</td>
+                </tr>
+              </tbody>
+            </table>
+          
+            <p><strong>Dependencia transitiva detectada:</strong></p>
             <ul class="sql__notas--listas">
-              <li>Los valores no pueden estar divididos dentro de un mismo campo.</li>
-              <li>No se permiten listas, arrays o varios datos en una sola celda.</li>
-              <li>Todas las filas deben tener la misma cantidad de columnas.</li>
+              <li>id_empleado <i class="bi bi-arrow-right"></i> departamento</li>
+              <li>departamento <i class="bi bi-arrow-right"></i> nombre_del_departamento</li>
+            </ul>
+            <p>Entonces por transitividad: id_empleado <i class="bi bi-arrow-right"></i> nombre_del_departamento Esto rompe 3FN porque un dato depende de un atributo no clave.</p>
+          
+            <p>Mejora (solución correcta en 3FN):</p>
+          
+            <p>Tabla departamentos</p>
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>id_departamento</th>
+                  <th>departamento</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>RRHH</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Sistemas</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Marketing</td>
+                </tr>
+              </tbody>
+            </table>
+          
+            <p>Tabla empleados</p>
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>id_empleado</th>
+                  <th>nombre</th>
+                  <th>id_departamento</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Ana Gomez</td>
+                  <td>1</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Juan Perez</td>
+                  <td>2</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Laura Diaz</td>
+                  <td>3</td>
+                </tr>
+              </tbody>
+            </table>
+          
+            <p>Resultado:</p>
+            <ul class="sql__notas--listas ">
+              <li>No hay dependencias transitivas.</li>
+              <li>No se repite el nombre del departamento.</li>
+              <li>La base queda limpia y consistente.</li>
             </ul>
           </div>
-
-          <div>
-            <h3>2ª Forma Normal (2FN)</h3>
-            <p>Una tabla está en 2FN cuando cumple 1FN y además no existen dependencias parciales, es decir, ningún atributo depende de solo una parte de una clave primaria compuesta.</p>
-            <ul class="sql__notas--listas">
-              <li>La clave primaria puede ser simple o compuesta.</li>
-              <li>Se eliminan campos que dependen de solo una parte de la clave compuesta.</li>
-              <li>Los atributos deben depender completamente de la clave primaria.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3>3ª Forma Normal (3FN)</h3>
-            <p>Una tabla está en 3FN cuando cumple 2FN y además no existen dependencias transitivas, es decir, cuando un atributo no depende de otro atributo que no sea la clave primaria.</p>
-            <ul class="sql__notas--listas">
-              <li>Eliminar columnas que dependen de otras columnas no clave.</li>
-              <li>Evitar que un atributo describa a otro atributo.</li>
-              <li>Solo deben quedar datos que dependan directamente de la clave primaria.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3>Forma Normal de Boyce-Codd (FNBC)</h3>
-            <p>Es una versión más estricta de la 3FN. Se aplica cuando existen dependencias funcionales complicadas o claves alternativas que provocan inconsistencias.</p>
-            <ul class="sql__notas--listas">
-              <li>La clave determinante siempre debe ser una clave candidata.</li>
-              <li>Evita anomalías avanzadas de actualización.</li>
-              <li>Es útil para bases con múltiples claves candidatas.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3>Ventajas de normalizar</h3>
-            <p>La normalización mantiene la base limpia, ordenada y eficiente, reduciendo errores y facilitando modificaciones futuras.</p>
-            <ul class="sql__notas--listas">
-              <li>Reduce redundancia de datos.</li>
-              <li>Facilita actualizaciones y mantenimiento.</li>
-              <li>Evita inconsistencias en la información.</li>
-              <li>Mejora la integridad de la base.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3>Desventajas de normalizar</h3>
-            <p>Demasiada normalización puede generar demasiadas tablas, dificultar ciertas consultas y requerir más JOINs.</p>
-            <ul class="sql__notas--listas">
-              <li>Puede aumentar el número de tablas.</li>
-              <li>Las consultas pueden volverse más complejas.</li>
-              <li>Puede afectar rendimiento en reportes pesados.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3>Cuándo no normalizar demasiado</h3>
-            <p>En sistemas donde la velocidad de lectura es más importante que la organización estricta, una ligera desnormalización puede ser útil.</p>
-            <ul class="sql__notas--listas">
-              <li>Reportes muy grandes.</li>
-              <li>Consultas que requieren mínimos JOINs.</li>
-              <li>Lecturas masivas frecuentes.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3>Resumen final</h3>
-            <p>La normalización organiza la base en formas normales, evitando redundancias y garantizando integridad. Es clave para un diseño robusto y profesional, y se aplica antes de implementar la base en SQL para asegurar una estructura sólida y sin errores.</p>
-          </div>
+        
         </article>
+
+        <!-- INICIO  DE LA SECCION DE DEPENDENCIA TRANSITIVA -->
+        <article>
+          <h2>Dependencia transitiva</h2>
+          <div id="dependenciaTransitiva1">
+            <h3>En matemática y lógica</h3>
+            <p>Una relación es transitiva cuando:</p>
+            <ul class="sql__notas--listas">
+              <li>Si A <i class="bi bi-arrow-right"></i> B y B <i class="bi bi-arrow-right"></i> C</li>
+              <li>Entonces A <i class="bi bi-arrow-right"></i> C</li>
+            </ul>
+          </div>
+        
+          <div id="dependenciaTransitiva2">
+            <h3>En bases de datos</h3>
+            <ul class="sql__notas--listas">
+              <li>Un atributo A determina B.</li>
+              <li>B determina C.</li>
+              <li>Por lo tanto, A determina C de forma indirecta.</li>
+            </ul>
+            <p>Cuando un dato no depende directamente de la clave primaria sino de otro campo no clave, aparece una dependencia transitiva. Esto rompe la Tercera Forma Normal.</p>
+
+            <p>Ejemplo</p>
+            <ul class="sql__notas--listas">
+              <li>id_empleado <i class="bi bi-arrow-right"></i> id_departamento</li>
+              <li>id_departamento <i class="bi bi-arrow-right"></i> nombre_del_departamento</li>
+            </ul>
+            <p>Entonces, por transitividad: id_empleado <i class="bi bi-arrow-right"></i> nombre_del_departamento(esto está mal porque depende de un atributo no clave).</p>
+          </div>
+        
+          <div id="dependenciaTransitiva3">
+            <h3>Corrección (Eliminar dependencia transitiva)</h3>
+          
+            <p>Tabla original:</p>
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>id_empleado</th>
+                  <th>nombre</th>
+                  <th>id_departamento</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Ana Gomez</td>
+                  <td>1</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Juan Perez</td>
+                  <td>2</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Laura Diaz</td>
+                  <td>3</td>
+                </tr>
+              </tbody>
+            </table>
+          
+            <p>Separación en dos tablas:</p>
+          
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>id_departamento</th>
+                  <th>departamento</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>RRHH</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Sistemas</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Marketing</td>
+                </tr>
+              </tbody>
+            </table>
+          
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>id_empleado</th>
+                  <th>nombre</th>
+                  <th>id_departamento</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Ana Gomez</td>
+                  <td>1</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Juan Perez</td>
+                  <td>2</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Laura Diaz</td>
+                  <td>3</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Martin Lopez</td>
+                  <td>2</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Sofia Ramirez</td>
+                  <td>1</td>
+                </tr>
+              </tbody>
+            </table>
+            <h5>Ventaja después de corregir</h5>
+            <p>Si agregas un nuevo empleado, no se repite el nombre del departamento. Todo queda limpio.</p>
+          </div>
+        
+          <div id="dependenciaTransitiva4">
+            <h3>¿Hasta qué forma normal llegar?</h3>
+            <p>Generalmente se normaliza hasta 3FN porque:</p>
+            <ul class="sql__notas--listas">
+              <li>Elimina redundancias innecesarias.</li>
+              <li>Evita anomalias de inserción, eliminación y actualización.</li>
+              <li>Mantiene buen equilibrio entre integridad y rendimiento.</li>
+            </ul>
+          </div>
+        
+          <div id="dependenciaTransitiva5">
+            <h3>¿Y la 4FN, 5FN y 6FN?</h3>
+          
+            <h4>Se aplican si:</h4>
+            <ul class="sql__notas--listas">
+              <li>Hay relaciones multivaluadas independientes.</li>
+              <li>Se requiere diseño muy riguroso.</li>
+              <li>Se busca un modelo perfecto o automatizable.</li>
+            </ul>
+          
+            <h4>No siempre se aplican si:</h4>
+            <ul class="sql__notas--listas">
+              <li>El sistema prioriza rendimiento (reportes).</li>
+              <li>Se permiten redundancias controladas.</li>
+              <li>El sistema es de lectura intensiva (data warehouse).</li>
+            </ul>
+          </div>
+        
+          <div id="dependenciaTransitiva6">
+            <h3>Formas normales más comunes</h3>
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>Forma</th>
+                  <th>Cambio principal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1FN</td>
+                  <td>Elimina multivalores y listas.</td>
+                </tr>
+                <tr>
+                  <td>2FN</td>
+                  <td>Elimina dependencias parciales.</td>
+                </tr>
+                <tr>
+                  <td>3FN</td>
+                  <td>Elimina dependencias transitivas.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        
+          <div id="dependenciaTransitiva7">
+            <h3>¿Cuándo se usan?</h3>
+            <table class="sql__tabla">
+              <thead>
+                <tr>
+                  <th>Forma normal</th>
+                  <th>¿Uso común?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1FN a 3FN</td>
+                  <td>Sí, base del diseño.</td>
+                </tr>
+                <tr>
+                  <td>BCNF</td>
+                  <td>A veces, según las claves candidatas.</td>
+                </tr>
+                <tr>
+                  <td>4FN y 5FN</td>
+                  <td>Solo para modelos especiales.</td>
+                </tr>
+                <tr>
+                  <td>6FN</td>
+                  <td>Académico o big data.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        
+        </article>
+
       </div>
     </section>
   </main>
